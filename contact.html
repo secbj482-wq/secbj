@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-900 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center lg:justify-start">
+                    <img src="assets/Image Contact.png" alt="Contact SecBj.tech" class="w-full h-32 rounded-none mb-6 object-cover">
+                </div>
+                <div class="text-left lg:order-last">
+                    <div class="inline-flex items-center px-4 py-2 bg-gray-100 rounded-none text-sm text-black font-medium mb-6">
+                        <i class="ri-customer-service-line w-4 h-4 flex items-center justify-center mr-2"></i>
+                        Support & Assistance
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                        Contactez
+                        <span class="text-black font-bold">-nous</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed max-w-xl">
+                        Une question sur nos formations ? Besoin d'informations personnalisées ? 
+                        Notre équipe est là pour vous accompagner.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Formulaire de contact -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Envoyez-nous un message</h2>
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="prenom" class="block text-sm font-medium text-gray-700 mb-2">Prénom</label>
+                                <input type="text" id="prenom" name="prenom" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors" required>
+                            </div>
+                            <div>
+                                <label for="nom" class="block text-sm font-medium text-gray-700 mb-2">Nom</label>
+                                <input type="text" id="nom" name="nom" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors" required>
+                        </div>
+                        
+                        <div>
+                            <label for="telephone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors">
+                        </div>
+                        
+                        <div>
+                            <label for="sujet" class="block text-sm font-medium text-gray-700 mb-2">Sujet</label>
+                            <select id="sujet" name="sujet" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="information-generale">Information générale</option>
+                                <option value="bcsj">Certification BCSJ</option>
+                                <option value="cnsa">Certification CNSA</option>
+                                <option value="bcpt">Certification BCPT</option>
+                                <option value="cism-bj">Certification CISM</option>
+                                <option value="cehb">Certification CEHB</option>
+                                <option value="partenariat">Partenariat</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors" placeholder="Décrivez votre demande..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-black text-white px-8 py-4 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Informations de contact -->
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8">Nos coordonnées</h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-gray-100 rounded-none flex items-center justify-center mr-4 flex-shrink-0">
+                                <div class="text-center text-gray-400">
+                                    <i class="ri-image-line text-lg mb-1"></i>
+                                    <p class="text-xs">Icône Adresse</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-2">Adresse</h3>
+                                <p class="text-gray-600 leading-relaxed">
+                                    Quartier Ganhi<br>
+                                    Rue des Écoles, Immeuble TechHub<br>
+                                    Cotonou, Bénin
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-gray-100 rounded-none flex items-center justify-center mr-4 flex-shrink-0">
+                                <div class="text-center text-gray-400">
+                                    <i class="ri-image-line text-lg mb-1"></i>
+                                    <p class="text-xs">Icône Téléphone</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-2">Téléphone</h3>
+                                <p class="text-gray-600">+229 21 30 45 67</p>
+                                <p class="text-gray-600">+229 97 12 34 56</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-gray-100 rounded-none flex items-center justify-center mr-4 flex-shrink-0">
+                                <div class="text-center text-gray-400">
+                                    <i class="ri-image-line text-lg mb-1"></i>
+                                    <p class="text-xs">Icône Email</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-2">Email</h3>
+                                <p class="text-gray-600">info@secbj.tech</p>
+                                <p class="text-gray-600">formations@secbj.tech</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-gray-100 rounded-none flex items-center justify-center mr-4 flex-shrink-0">
+                                <div class="text-center text-gray-400">
+                                    <i class="ri-image-line text-lg mb-1"></i>
+                                    <p class="text-xs">Icône Horaires</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-2">Horaires d'ouverture</h3>
+                                <p class="text-gray-600">Lundi - Vendredi : 8h00 - 18h00</p>
+                                <p class="text-gray-600">Samedi : 9h00 - 13h00</p>
+                                <p class="text-gray-600">Dimanche : Fermé</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Réseaux sociaux -->
+                    <div class="mt-12">
+                        <h3 class="font-bold text-gray-900 mb-4">Suivez-nous</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-gray-100 rounded-none flex items-center justify-center hover:bg-black hover:text-white transition-colors">
+                                <i class="ri-linkedin-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-100 rounded-none flex items-center justify-center hover:bg-black hover:text-white transition-colors">
+                                <i class="ri-twitter-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-100 rounded-none flex items-center justify-center hover:bg-black hover:text-white transition-colors">
+                                <i class="ri-facebook-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-gray-100 rounded-none flex items-center justify-center hover:bg-black hover:text-white transition-colors">
+                                <i class="ri-instagram-line text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Questions Fréquentes</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Retrouvez les réponses aux questions les plus courantes sur nos formations.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Comment s'inscrire à une formation ?</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Vous pouvez vous inscrire en nous contactant par téléphone, email ou en remplissant 
+                        le formulaire de contact. Notre équipe vous guidera dans le processus d'inscription.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Quels sont les modes de paiement acceptés ?</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Nous acceptons uniquement les paiements en ligne : virement bancaire, Mobile Money (MTN, Moov), 
+                        cartes bancaires et portefeuilles électroniques. Aucun paiement en espèces n'est accepté.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Les formations sont-elles disponibles en ligne ?</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Toutes nos formations sont 100% en ligne. Nous utilisons une plateforme d'apprentissage 
+                        moderne et interactive pour offrir une expérience d'apprentissage optimale à distance.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Délivrez-vous des certificats reconnus ?</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Absolument ! Nos certifications béninoises sont reconnues au niveau national et régional. 
+                        Elles sont alignées sur les standards internationaux de cybersécurité.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                <!-- Logo et description -->
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-12 w-auto filter invert brightness-0">
+                    <p class="text-gray-400 text-sm text-center md:text-left max-w-xs">
+                        Plateforme béninoise de cybersécurité
+                    </p>
+                </div>
+                
+                <!-- Liens utiles -->
+                <div class="text-center">
+                    <div class="flex flex-wrap justify-center gap-6 text-sm mb-3">
+                        <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-400 hover:text-white transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-400 hover:text-white transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                        <a href="inscription.html" class="text-gray-400 hover:text-white transition-colors">Inscription</a>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm">
+                        <a href="politique-confidentialite.html" class="text-gray-400 hover:text-white transition-colors">Politique de confidentialité</a>
+                        <a href="conditions-utilisation.html" class="text-gray-400 hover:text-white transition-colors">Conditions d'utilisation</a>
+                    </div>
+                </div>
+                
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3">
+                    <a href="https://linkedin.com/company/secbj-tech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-linkedin-fill text-sm"></i>
+                    </a>
+                    <a href="https://twitter.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-twitter-fill text-sm"></i>
+                    </a>
+                    <a href="https://facebook.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-facebook-fill text-sm"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-6 pt-4 text-center">
+                <p class="text-gray-500 text-xs">
+                    © 2025 SecBj.tech. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

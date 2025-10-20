@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Security : Sécuriser vos données dans le nuage - SecBj.tech</title>
+    <meta name="description" content="Guide complet pour sécuriser vos données et applications dans le cloud. Stratégies, outils et bonnes pratiques pour une migration sécurisée.">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm">
+                <a href="index.html" class="text-gray-500 hover:text-black">Accueil</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <a href="blog.html" class="text-gray-500 hover:text-black">Blog</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <span class="text-gray-900">Cloud Security : Sécuriser vos données dans le nuage</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <header class="mb-12">
+                <div class="w-16 h-16 flex items-center justify-center bg-gray-100 rounded-none mb-6">
+                    <i class="ri-cloud-line text-2xl text-black"></i>
+                </div>
+                <div class="text-sm text-gray-500 mb-4">25 Août 2025 • Cloud • 8 min de lecture</div>
+                <h1 class="text-4xl font-bold text-gray-900 mb-6">
+                    Cloud Security : Sécuriser vos données dans le nuage
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Guide complet pour sécuriser vos données et applications dans le cloud. 
+                    Découvrez les stratégies, outils et bonnes pratiques pour une migration 
+                    sécurisée et une gestion optimale de vos ressources cloud.
+                </p>
+            </header>
+
+            <div class="prose prose-lg max-w-none">
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Introduction au Cloud Security</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Le cloud computing a révolutionné la façon dont les entreprises stockent, 
+                    traitent et accèdent à leurs données. Cependant, cette transformation 
+                    numérique s'accompagne de nouveaux défis sécuritaires qui nécessitent 
+                    une approche structurée et des compétences spécialisées.
+                </p>
+
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-6 mb-8">
+                    <h4 class="font-semibold text-blue-800 mb-3">Statistiques du marché cloud :</h4>
+                    <ul class="text-blue-700 space-y-2">
+                        <li>• 94% des entreprises utilisent des services cloud</li>
+                        <li>• 83% des charges de travail seront dans le cloud d'ici 2025</li>
+                        <li>• 45% des violations de données impliquent le cloud</li>
+                        <li>• 27% d'augmentation des investissements en sécurité cloud</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Modèles de déploiement cloud</h2>
+                
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <i class="ri-cloud-line text-3xl text-black mb-4"></i>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Cloud Public</h3>
+                        <p class="text-gray-600 text-sm mb-4">Services partagés via Internet</p>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li>• AWS, Azure, GCP</li>
+                            <li>• Coûts réduits</li>
+                            <li>• Scalabilité élevée</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <i class="ri-building-line text-3xl text-black mb-4"></i>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Cloud Privé</h3>
+                        <p class="text-gray-600 text-sm mb-4">Infrastructure dédiée</p>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li>• Contrôle total</li>
+                            <li>• Sécurité renforcée</li>
+                            <li>• Coûts élevés</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <i class="ri-shuffle-line text-3xl text-black mb-4"></i>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3">Cloud Hybride</h3>
+                        <p class="text-gray-600 text-sm mb-4">Combinaison des deux</p>
+                        <ul class="text-gray-600 text-sm space-y-1">
+                            <li>• Flexibilité optimale</li>
+                            <li>• Complexité accrue</li>
+                            <li>• Gestion multi-cloud</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Modèle de responsabilité partagée</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    La sécurité dans le cloud repose sur un modèle de responsabilité partagée 
+                    entre le fournisseur de services cloud et le client. Comprendre cette 
+                    répartition est essentiel pour une stratégie de sécurité efficace.
+                </p>
+
+                <div class="bg-black text-white p-6 rounded-none mb-8">
+                    <h4 class="font-semibold mb-4">Responsabilités du fournisseur cloud :</h4>
+                    <ul class="space-y-2">
+                        <li>✓ Sécurité physique des datacenters</li>
+                        <li>✓ Infrastructure réseau et hyperviseur</li>
+                        <li>✓ Sécurité des services gérés</li>
+                        <li>✓ Conformité et certifications</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-none border-l-4 border-black mb-8">
+                    <h4 class="font-semibold text-gray-900 mb-4">Responsabilités du client :</h4>
+                    <ul class="text-gray-700 space-y-2">
+                        <li>• Configuration sécurisée des services</li>
+                        <li>• Gestion des identités et accès</li>
+                        <li>• Chiffrement des données</li>
+                        <li>• Surveillance et monitoring</li>
+                        <li>• Conformité applicative</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Principales menaces cloud</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Mauvaise configuration</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les erreurs de configuration représentent 65% des incidents de sécurité cloud. 
+                    Buckets S3 ouverts, groupes de sécurité permissifs, ou bases de données 
+                    non chiffrées exposent les organisations à des risques majeurs.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Accès non autorisé</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les comptes compromis, les clés API exposées et les privilèges excessifs 
+                    permettent aux attaquants d'accéder aux ressources cloud et de voler 
+                    des données sensibles.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Insiders malveillants</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les employés ayant accès aux systèmes cloud peuvent abuser de leurs 
+                    privilèges pour voler des données ou saboter les opérations.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Stratégies de sécurisation</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Identity and Access Management (IAM)</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    L'IAM constitue le fondement de la sécurité cloud. Implémentez le principe 
+                    du moindre privilège, utilisez l'authentification multi-facteurs et 
+                    auditez régulièrement les permissions.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-white border border-gray-200 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-3">Bonnes pratiques IAM</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• Rotation régulière des clés</li>
+                            <li>• Groupes et rôles granulaires</li>
+                            <li>• Authentification forte (MFA)</li>
+                            <li>• Audit des accès</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-3">Outils recommandés</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• AWS IAM / Azure AD</li>
+                            <li>• Okta / Auth0</li>
+                            <li>• HashiCorp Vault</li>
+                            <li>• CyberArk PAM</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Chiffrement des données</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Chiffrez vos données en transit et au repos. Utilisez des clés de 
+                    chiffrement gérées par des services dédiés (KMS) et implémentez 
+                    une politique de gestion des clés robuste.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Surveillance et monitoring</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Déployez une surveillance continue avec des outils SIEM cloud-native. 
+                    Configurez des alertes pour les activités suspectes et maintenez 
+                    des logs détaillés pour l'analyse forensique.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Outils de sécurité cloud</h2>
+                
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-4">CSPM (Cloud Security Posture Management)</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• Prisma Cloud (Palo Alto)</li>
+                            <li>• AWS Security Hub</li>
+                            <li>• Azure Security Center</li>
+                            <li>• Google Security Command Center</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-4">CWPP (Cloud Workload Protection)</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• Trend Micro Deep Security</li>
+                            <li>• Qualys VMDR</li>
+                            <li>• CrowdStrike Falcon</li>
+                            <li>• Aqua Security</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Conformité et gouvernance</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Frameworks de conformité</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Alignez votre stratégie cloud sur les frameworks de conformité pertinents : 
+                    ISO 27001, SOC 2, GDPR, HIPAA. Documentez vos processus et maintenez 
+                    des preuves d'audit.
+                </p>
+
+                <div class="bg-blue-50 p-6 rounded-none mb-8">
+                    <h4 class="font-semibold text-blue-800 mb-4">Certifications cloud importantes :</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <ul class="text-blue-700 space-y-2">
+                            <li>• SOC 1/2/3</li>
+                            <li>• ISO 27001/27017/27018</li>
+                            <li>• FedRAMP (US Gov)</li>
+                        </ul>
+                        <ul class="text-blue-700 space-y-2">
+                            <li>• PCI DSS</li>
+                            <li>• HIPAA/HITECH</li>
+                            <li>• GDPR (Europe)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Plan de réponse aux incidents</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Développez un plan de réponse aux incidents spécifique au cloud. 
+                    Incluez les procédures d'escalade, les contacts d'urgence du fournisseur 
+                    cloud et les outils de forensique cloud.
+                </p>
+
+                <div class="bg-red-50 p-6 rounded-none mb-8">
+                    <h4 class="font-semibold text-red-800 mb-4">Étapes de réponse aux incidents :</h4>
+                    <ol class="text-red-700 space-y-2">
+                        <li><strong>1.</strong> Détection et analyse</li>
+                        <li><strong>2.</strong> Confinement et éradication</li>
+                        <li><strong>3.</strong> Récupération et surveillance</li>
+                        <li><strong>4.</strong> Leçons apprises et amélioration</li>
+                    </ol>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Conclusion</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    La sécurité cloud nécessite une approche holistique combinant technologies, 
+                    processus et compétences humaines. Les organisations doivent investir dans 
+                    la formation de leurs équipes et adopter une culture de sécurité partagée.
+                </p>
+                
+                <p class="text-gray-700 leading-relaxed">
+                    SecBj.tech propose des formations spécialisées en sécurité cloud dans 
+                    ses certifications BSCP et CBEH pour développer ces compétences critiques.
+                </p>
+            </div>
+
+            <!-- Author Info -->
+            <div class="mt-16 pt-8 border-t border-gray-200">
+                <div class="flex items-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-none flex items-center justify-center mr-4">
+                        <i class="ri-user-line text-2xl text-gray-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">Dr. Amina KONE</h4>
+                        <p class="text-gray-600">Architecte Cloud Security - SecBj.tech</p>
+                        <p class="text-sm text-gray-500">Experte en sécurité des infrastructures cloud et DevSecOps</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">
+                Maîtrisez la sécurité cloud
+            </h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Développez vos compétences en sécurité des infrastructures cloud
+            </p>
+            <a href="cbeh.html" class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-50 transition-colors">
+                Découvrir la certification CBEH
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCFA : Fundamentals Associate</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">BSCP : Security Certified Practitioner</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CBEH : Certified Ethical Hacker</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BPCP : Penetration & Control Professional</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">BCMS : Cybersecurity Manager Standard</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

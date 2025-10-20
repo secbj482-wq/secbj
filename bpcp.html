@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCPT : Benin Certified Penetration Tester - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Certifications</a>
+                        <a href="a-propos.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="blog.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Blog</a>
+                        <a href="evenements.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Événements</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button text-gray-700 hover:text-black focus:outline-none focus:text-black">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-gray-200">
+                <a href="index.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">Accueil</a>
+                <a href="catalogue.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">Certifications</a>
+                <a href="a-propos.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">À propos</a>
+                <a href="blog.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">Blog</a>
+                <a href="evenements.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">Événements</a>
+                <a href="contact.html" class="text-gray-700 hover:text-black block px-3 py-2 text-base font-medium">Contact</a>
+                <a href="inscription.html" class="bg-black text-white block px-3 py-2 text-base font-medium rounded-none">Inscription</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center px-4 py-2 bg-white rounded-none text-sm text-black font-medium mb-6 border border-gray-200">
+                        <i class="ri-shield-keyhole-line w-4 h-4 flex items-center justify-center mr-2"></i>
+                        Pentesting avancé • Niveau Avancé
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-black mb-6">BCPT : Benin Certified Penetration Tester</h1>
+                    <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                        Niveau avancé spécialisé en pentesting et évaluation de vulnérabilités.
+                    </p>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Devenez un expert en sécurité offensive et défensive avancée.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="inscription.html" class="bg-black text-white px-8 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors text-center block">
+                            S'inscrire maintenant
+                        </a>
+                        <a href="catalogue.html" class="border border-gray-300 text-gray-700 px-8 py-3 rounded-none font-medium hover:border-black hover:text-black transition-colors text-center">
+                            Voir toutes les certifications
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="bg-white p-8 rounded-none shadow-lg border border-gray-200">
+                        <div class="flex items-center mb-6">
+                            <i class="ri-shield-keyhole-line text-3xl text-black mr-4"></i>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">BCPT</h3>
+                                <p class="text-gray-600">Benin Certified Penetration Tester</p>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <span class="text-gray-600">Durée</span>
+                                <span class="font-medium text-black">90 heures</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <span class="text-gray-600">Niveau</span>
+                                <span class="font-medium text-black">Avancé</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-gray-100">
+                                <span class="text-gray-600">Format</span>
+                                <span class="font-medium text-black">100% en ligne</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="text-gray-600">Prix</span>
+                                <span class="font-bold text-black text-xl">180 000 FCFA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programme détaillé -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-6">Programme de formation</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Un programme complet pour maîtriser les techniques avancées de pénétration et de contrôle de sécurité
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 1 : Techniques de pénétration avancées</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Exploitation avancée de vulnérabilités</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Techniques de post-exploitation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Pivoting et mouvement latéral</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Évasion de détection</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 2 : Contrôle et défense avancée</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Conception d'architectures sécurisées</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Implémentation de contrôles de sécurité</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Détection et réponse aux menaces</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Forensic et analyse d'incidents</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 3 : Sécurité des applications</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Audit de code et SAST/DAST</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Sécurité des API et microservices</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">DevSecOps et intégration continue</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Sécurité cloud native</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 4 : Projet pratique</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Audit complet d'infrastructure</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Rapport d'audit professionnel</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Présentation aux parties prenantes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Plan de remédiation</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prérequis et certification -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold text-black mb-8">Prérequis</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Certification CEHB requise</h3>
+                                <p class="text-gray-600">Avoir obtenu la certification CEHB ou équivalent</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Expérience professionnelle</h3>
+                                <p class="text-gray-600">Minimum 3 ans d'expérience en sécurité informatique</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Compétences techniques</h3>
+                                <p class="text-gray-600">Maîtrise des outils de pentest et des systèmes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2 class="text-3xl font-bold text-black mb-8">Certification</h2>
+                    <div class="bg-white p-8 rounded-none border border-gray-200">
+                        <div class="text-center mb-6">
+                            <i class="ri-award-line text-5xl text-black mb-4"></i>
+                            <h3 class="text-xl font-bold text-gray-900">BCPT Certified</h3>
+                            <p class="text-gray-600">Benin Certified Penetration Tester</p>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="ri-time-line text-black mr-3"></i>
+                                <span class="text-gray-700">Examen pratique de 8 heures</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-file-text-line text-black mr-3"></i>
+                                <span class="text-gray-700">Rapport d'audit complet</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-presentation-line text-black mr-3"></i>
+                                <span class="text-gray-700">Soutenance orale</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-medal-line text-black mr-3"></i>
+                                <span class="text-gray-700">Certification valide 3 ans</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-black text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Prêt à devenir un expert BCPT ?</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Rejoignez l'élite des professionnels de la cybersécurité béninoise avec cette certification technique avancée.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="inscription.html" class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-100 transition-colors">
+                    S'inscrire maintenant
+                </a>
+                <a href="contact.html" class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-50 transition-colors">
+                    Nous contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-linkedin-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCSJ : Benin Cyber Security Junior</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">CNSA : Certified Network Security Analyst</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CEHB : Certified Ethical Hacker – Benin</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BCPT : Benin Certified Penetration Tester</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">CISM : Certified Information Security Manager – Benin</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="inscription.html" class="hover:text-white transition-colors">Inscription</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.ification en cybersécurité.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-button" class="chatbot-button">
+        <i class="ri-message-3-line"></i>
+    </div>
+
+    <div id="chatbot-popup" class="chatbot-popup">
+        <div class="chatbot-header">
+            <h3>Assistant SecBj.tech</h3>
+            <button id="chatbot-close" class="chatbot-close">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        
+        <div id="chatbot-messages" class="chatbot-messages">
+            <!-- Messages will be added here -->
+        </div>
+        
+        <div class="chatbot-quick-actions">
+            <button class="quick-action-btn">Nos certifications</button>
+            <button class="quick-action-btn">Tarifs</button>
+            <button class="quick-action-btn">Inscription</button>
+            <button class="quick-action-btn">Événements</button>
+        </div>
+        
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Tapez votre message...">
+            <button id="chatbot-send">
+                <i class="ri-send-plane-line"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

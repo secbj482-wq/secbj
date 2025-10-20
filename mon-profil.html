@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Profil - SecBj.tech</title>
+    <meta name="description" content="Gérez votre profil utilisateur SecBj.tech - Informations personnelles et préférences">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="dashboard.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Tableau de bord</a>
+                    <a href="mes-formations.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Mes formations</a>
+                    <a href="certificats.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Certificats</a>
+                    <a href="evenements.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Événements</a>
+                    
+                    <!-- User Menu -->
+                    <div class="relative">
+                        <button id="user-menu-btn" class="flex items-center text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">
+                            <div class="w-8 h-8 bg-black rounded-none flex items-center justify-center text-white mr-2">
+                                <i class="ri-user-line"></i>
+                            </div>
+                            Marie ADJOVI
+                            <i class="ri-arrow-down-s-line ml-1"></i>
+                        </button>
+                        
+                        <div id="user-menu" class="absolute right-0 mt-2 w-48 bg-white border border-gray-200 rounded-none shadow-lg hidden">
+                            <a href="mon-profil.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 bg-gray-50">Mon profil</a>
+                            <a href="parametres.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Paramètres</a>
+                            <a href="support.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Support</a>
+                            <hr class="border-gray-200">
+                            <a href="index.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-50">Se déconnecter</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Mon Profil</h1>
+                    <p class="text-gray-600 mt-1">Gérez vos informations personnelles et préférences</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="edit-profile-btn" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">
+                        <i class="ri-edit-line mr-2"></i>Modifier le profil
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Profil principal -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Informations personnelles -->
+                <div class="bg-white border border-gray-200 rounded-none">
+                    <div class="p-6 border-b border-gray-200">
+                        <h2 class="text-xl font-bold text-gray-900">Informations personnelles</h2>
+                    </div>
+                    <div class="p-6">
+                        <form id="profile-form">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Prénom</label>
+                                    <input type="text" id="firstName" value="Marie" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Nom</label>
+                                    <input type="text" id="lastName" value="ADJOVI" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input type="email" id="email" value="marie.adjovi@secbj.tech" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
+                                    <input type="tel" id="phone" value="+229 97 12 34 56" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Pays</label>
+                                    <input type="text" id="country" value="Bénin" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Ville</label>
+                                    <input type="text" id="city" value="Cotonou" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Profession</label>
+                                    <input type="text" id="profession" value="Analyste en Cybersécurité" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Entreprise</label>
+                                    <input type="text" id="company" value="TechSecure Bénin SARL" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Bio</label>
+                                    <textarea id="bio" rows="3" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" readonly>Passionnée de cybersécurité avec 5 ans d'expérience dans l'analyse des menaces et la réponse aux incidents. Spécialisée dans la sécurité des infrastructures critiques et la formation en sensibilisation à la cybersécurité.</textarea>
+                                </div>
+                            </div>
+                            
+                            <div id="form-actions" class="mt-6 flex space-x-4 hidden">
+                                <button type="submit" class="bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">
+                                    Sauvegarder
+                                </button>
+                                <button type="button" id="cancel-edit-btn" class="border border-gray-300 text-gray-700 px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-50 transition-colors">
+                                    Annuler
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Sécurité du compte -->
+                <div class="bg-white border border-gray-200 rounded-none">
+                    <div class="p-6 border-b border-gray-200">
+                        <h2 class="text-xl font-bold text-gray-900">Sécurité du compte</h2>
+                    </div>
+                    <div class="p-6 space-y-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 class="text-lg font-medium text-gray-900">Mot de passe</h3>
+                                <p class="text-sm text-gray-600">Dernière modification: 15 août 2025</p>
+                            </div>
+                            <button class="border border-gray-300 text-gray-700 px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-50 transition-colors">
+                                Modifier
+                            </button>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 class="text-lg font-medium text-gray-900">Authentification à deux facteurs</h3>
+                                <p class="text-sm text-gray-600">Sécurisez votre compte avec 2FA</p>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-sm text-green-600 mr-3">Activé</span>
+                                <button class="border border-gray-300 text-gray-700 px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-50 transition-colors">
+                                    Gérer
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 class="text-lg font-medium text-gray-900">Sessions actives</h3>
+                                <p class="text-sm text-gray-600">Gérez vos connexions actives</p>
+                            </div>
+                            <button class="border border-gray-300 text-gray-700 px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-50 transition-colors">
+                                Voir tout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Préférences de formation -->
+                <div class="bg-white border border-gray-200 rounded-none">
+                    <div class="p-6 border-b border-gray-200">
+                        <h2 class="text-xl font-bold text-gray-900">Préférences de formation</h2>
+                    </div>
+                    <div class="p-6 space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-3">Domaines d'intérêt</label>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                                <label class="flex items-center">
+                                    <input type="checkbox" checked class="mr-2 rounded-none">
+                                    <span class="text-sm">Pentest</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" checked class="mr-2 rounded-none">
+                                    <span class="text-sm">SOC/SIEM</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2 rounded-none">
+                                    <span class="text-sm">Forensic</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" checked class="mr-2 rounded-none">
+                                    <span class="text-sm">Gouvernance</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2 rounded-none">
+                                    <span class="text-sm">Cloud Security</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" checked class="mr-2 rounded-none">
+                                    <span class="text-sm">IA & Sécurité</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Niveau d'expérience</label>
+                            <select class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm">
+                                <option>Débutant</option>
+                                <option selected>Intermédiaire</option>
+                                <option>Avancé</option>
+                                <option>Expert</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Objectifs de carrière</label>
+                            <textarea rows="3" class="w-full border border-gray-300 rounded-none px-3 py-2 text-sm" placeholder="Décrivez vos objectifs professionnels...">Devenir experte en réponse aux incidents et diriger une équipe SOC dans les 2 prochaines années.</textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="space-y-6">
+                <!-- Photo de profil -->
+                <div class="bg-white border border-gray-200 rounded-none p-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Photo de profil</h3>
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-black rounded-none flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="ri-user-line text-6xl"></i>
+                        </div>
+                        <button class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors mb-2">
+                            Changer la photo
+                        </button>
+                        <p class="text-xs text-gray-500">JPG, PNG max 2MB</p>
+                    </div>
+                </div>
+
+                <!-- Statistiques -->
+                <div class="bg-white border border-gray-200 rounded-none p-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Statistiques</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Membre depuis</span>
+                            <span class="font-medium">Mai 2025</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Formations terminées</span>
+                            <span class="font-medium">2</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Heures d'étude</span>
+                            <span class="font-medium">142h</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Certificats obtenus</span>
+                            <span class="font-medium">2</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-600">Événements participés</span>
+                            <span class="font-medium">5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges -->
+                <div class="bg-white border border-gray-200 rounded-none p-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Badges obtenus</h3>
+                    <div class="grid grid-cols-3 gap-3">
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-green-100 rounded-none flex items-center justify-center mx-auto mb-2">
+                                <i class="ri-award-line text-green-600 text-xl"></i>
+                            </div>
+                            <p class="text-xs text-gray-600">Premier certificat</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-blue-100 rounded-none flex items-center justify-center mx-auto mb-2">
+                                <i class="ri-book-open-line text-blue-600 text-xl"></i>
+                            </div>
+                            <p class="text-xs text-gray-600">Étudiant assidu</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-12 h-12 bg-purple-100 rounded-none flex items-center justify-center mx-auto mb-2">
+                                <i class="ri-group-line text-purple-600 text-xl"></i>
+                            </div>
+                            <p class="text-xs text-gray-600">Participant actif</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Actions rapides -->
+                <div class="bg-white border border-gray-200 rounded-none p-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Actions rapides</h3>
+                    <div class="space-y-3">
+                        <button onclick="window.location.href='certificats.html'" class="w-full text-left px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 rounded-none transition-colors">
+                            <i class="ri-award-line mr-2"></i>Mes certificats
+                        </button>
+                        <button onclick="window.location.href='mes-formations.html'" class="w-full text-left px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 rounded-none transition-colors">
+                            <i class="ri-book-line mr-2"></i>Mes formations
+                        </button>
+                        <button onclick="window.location.href='parametres.html'" class="w-full text-left px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 rounded-none transition-colors">
+                            <i class="ri-settings-line mr-2"></i>Paramètres
+                        </button>
+                        <button onclick="window.location.href='support.html'" class="w-full text-left px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 rounded-none transition-colors">
+                            <i class="ri-customer-service-line mr-2"></i>Support
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Mes formations</button>
+                    <button class="quick-action-btn">Certificats</button>
+                    <button class="quick-action-btn">Événements</button>
+                    <button class="quick-action-btn">Support technique</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Menu utilisateur
+        document.getElementById('user-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('user-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Fermer le menu si on clique ailleurs
+        document.addEventListener('click', function(e) {
+            const menuBtn = document.getElementById('user-menu-btn');
+            const menu = document.getElementById('user-menu');
+            
+            if (!menuBtn.contains(e.target) && !menu.contains(e.target)) {
+                menu.classList.add('hidden');
+            }
+        });
+
+        // Édition du profil
+        document.getElementById('edit-profile-btn').addEventListener('click', function() {
+            const inputs = document.querySelectorAll('#profile-form input, #profile-form textarea');
+            const actions = document.getElementById('form-actions');
+            
+            inputs.forEach(input => {
+                if (input.id !== 'email') { // L'email ne peut pas être modifié
+                    input.removeAttribute('readonly');
+                    input.classList.add('bg-white');
+                }
+            });
+            
+            actions.classList.remove('hidden');
+            this.style.display = 'none';
+        });
+
+        // Annuler l'édition
+        document.getElementById('cancel-edit-btn').addEventListener('click', function() {
+            const inputs = document.querySelectorAll('#profile-form input, #profile-form textarea');
+            const actions = document.getElementById('form-actions');
+            const editBtn = document.getElementById('edit-profile-btn');
+            
+            inputs.forEach(input => {
+                input.setAttribute('readonly', true);
+                input.classList.remove('bg-white');
+            });
+            
+            actions.classList.add('hidden');
+            editBtn.style.display = 'inline-flex';
+            
+            // Restaurer les valeurs originales
+            document.getElementById('firstName').value = 'Marie';
+            document.getElementById('lastName').value = 'ADJOVI';
+            document.getElementById('phone').value = '+229 97 12 34 56';
+            document.getElementById('country').value = 'Bénin';
+            document.getElementById('city').value = 'Cotonou';
+            document.getElementById('profession').value = 'Analyste en Cybersécurité';
+            document.getElementById('company').value = 'TechSecure Bénin SARL';
+        });
+
+        // Sauvegarder le profil
+        document.getElementById('profile-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const inputs = document.querySelectorAll('#profile-form input, #profile-form textarea');
+            const actions = document.getElementById('form-actions');
+            const editBtn = document.getElementById('edit-profile-btn');
+            
+            // Simulation de la sauvegarde
+            alert('Profil mis à jour avec succès !');
+            
+            inputs.forEach(input => {
+                input.setAttribute('readonly', true);
+                input.classList.remove('bg-white');
+            });
+            
+            actions.classList.add('hidden');
+            editBtn.style.display = 'inline-flex';
+        });
+    </script>
+</body>
+</html>

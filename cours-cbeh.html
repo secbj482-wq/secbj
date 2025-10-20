@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBEH - Module 5: Reconnaissance Avancée - SecBj.tech</title>
+    <meta name="description" content="Formation CBEH - Module 5: Techniques de reconnaissance avancée en tests d'intrusion">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#ffffff',
+                        accent: '#000000',
+                        warning: '#f59e0b',
+                        terminal: '#ffffff'
+                    },
+                    fontFamily: {
+                        'mono': ['JetBrains Mono', 'monospace'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .terminal-window {
+            background: #ffffff;
+            border: 1px solid #e5e7eb; /* gray-200 */
+        }
+        .code-block {
+            background: #f9fafb; /* gray-50 */
+            border: 1px solid #e5e7eb; /* gray-200 */
+        }
+        .progress-ring {
+            transform: rotate(-90deg);
+        }
+        .progress-ring-circle {
+            stroke-dasharray: 251.2;
+            stroke-dashoffset: 125.6;
+            transition: stroke-dashoffset 0.5s ease-in-out;
+        }
+        .sidebar-nav {
+            scrollbar-width: thin;
+            scrollbar-color: #d1d5db #ffffff; /* thumb gray-300 on white */
+        }
+        .sidebar-nav::-webkit-scrollbar {
+            width: 6px;
+        }
+        .sidebar-nav::-webkit-scrollbar-track {
+            background: #ffffff;
+        }
+        .sidebar-nav::-webkit-scrollbar-thumb {
+            background: #d1d5db; /* gray-300 */
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="font-sans bg-white text-gray-900">
+    <!-- Header fixe -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-14">
+                <div class="flex items-center space-x-4">
+                    <button onclick="window.location.href='dashboard.html'" class="text-gray-600 hover:text-black transition-colors">
+                        <i class="ri-arrow-left-line text-xl"></i>
+                    </button>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-black rounded-none flex items-center justify-center">
+                            <i class="ri-shield-check-line text-white text-sm font-bold"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-sm font-semibold text-gray-900">CBEH</h1>
+                            <p class="text-xs text-gray-600">Module 5: Reconnaissance Avancée</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <!-- Progression circulaire -->
+                    <div class="relative w-10 h-10">
+                        <svg class="progress-ring w-10 h-10">
+                            <circle class="progress-ring-circle stroke-black" stroke-width="3" fill="transparent" r="16" cx="20" cy="20"/>
+                        </svg>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span class="text-xs font-bold text-black">65%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="text-right">
+                        <p class="text-xs text-gray-600">52/80 heures</p>
+                        <p class="text-xs text-gray-900 font-medium">28h restantes</p>
+                    </div>
+                    
+                    <button id="settings-btn" class="text-gray-600 hover:text-black transition-colors">
+                        <i class="ri-settings-3-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="flex min-h-screen pt-14 flex-col md:flex-row">
+        <!-- Sidebar Navigation -->
+        <aside class="w-full md:w-80 bg-white border-r border-gray-200 flex flex-col">
+            <!-- Module Info -->
+            <div class="p-4 border-b border-gray-200 sticky top-14 bg-white z-10">
+                <h2 class="text-lg font-bold text-gray-900 mb-2">Module 5: Reconnaissance Avancée</h2>
+                <div class="flex items-center space-x-4 text-sm text-gray-600">
+                    <span><i class="ri-time-line mr-1"></i>8h</span>
+                    <span><i class="ri-file-list-line mr-1"></i>12 leçons</span>
+                    <span><i class="ri-trophy-line mr-1"></i>Lab inclus</span>
+                </div>
+                <div class="mt-3">
+                    <div class="flex justify-between text-sm text-gray-600 mb-1">
+                        <span>Progression du module</span>
+                        <span>3/12 leçons</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-none h-2">
+                        <div class="bg-black h-2 rounded-none" style="width: 25%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation des leçons -->
+            <nav class="flex-1 overflow-y-auto sidebar-nav p-4">
+                <div class="space-y-2">
+                    <div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-3">Leçons</div>
+                    
+                    <!-- Leçon 1 - Terminée -->
+                    <div id="lesson-1" class="flex items-center p-3 rounded-none bg-gray-50 border-l-2 border-black hover:bg-gray-100 transition-colors cursor-pointer outline-none focus:ring-2 focus:ring-black focus:ring-offset-2" tabindex="0" role="button">
+                        <div class="w-6 h-6 bg-black rounded-none flex items-center justify-center mr-3">
+                            <i class="ri-check-line text-white text-sm"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">Introduction à la reconnaissance</h4>
+                            <p class="text-xs text-gray-600">45 min • Terminé</p>
+                        </div>
+                    </div>
+
+                    <!-- Leçon 2 - Terminée -->
+                    <div id="lesson-2" class="flex items-center p-3 rounded-none bg-gray-50 border-l-2 border-black hover:bg-gray-100 transition-colors cursor-pointer outline-none focus:ring-2 focus:ring-black focus:ring-offset-2" tabindex="0" role="button" aria-label="Leçon 2: OSINT et collecte passive">
+                        <div class="w-6 h-6 bg-black rounded-none flex items-center justify-center mr-3">
+                            <i class="ri-check-line text-white text-sm"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">OSINT et collecte passive</h4>
+                            <p class="text-xs text-gray-600">60 min • Terminé</p>
+                        </div>
+                    </div>
+
+                    <!-- Leçon 3 - En cours -->
+                    <div id="lesson-3" class="flex items-center p-3 rounded-none bg-gray-100 border-l-2 border-black cursor-pointer outline-none focus:ring-2 focus:ring-black focus:ring-offset-2" tabindex="0" role="button" aria-current="true">
+                        <div class="w-6 h-6 bg-black rounded-none flex items-center justify-center mr-3">
+                            <i class="ri-play-line text-white text-sm"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-900">Scanning et énumération</h4>
+                            <p class="text-xs text-gray-600">75 min • En cours (35%)</p>
+                        </div>
+                    </div>
+
+                    <!-- Leçons suivantes -->
+                    <div class="flex items-center p-3 rounded-none hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="w-6 h-6 bg-gray-200 rounded-none flex items-center justify-center mr-3">
+                            <span class="text-xs text-gray-600">4</span>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-700">Nmap avancé</h4>
+                            <p class="text-xs text-gray-500">90 min</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center p-3 rounded-none hover:bg-gray-50 transition-colors cursor-pointer">
+                        <div class="w-6 h-6 bg-gray-200 rounded-none flex items-center justify-center mr-3">
+                            <span class="text-xs text-gray-600">5</span>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium text-gray-700">Énumération des services</h4>
+                            <p class="text-xs text-gray-500">60 min</p>
+                        </div>
+                    </div>
+
+                    <!-- Lab pratique -->
+                    <div class="mt-6">
+                        <div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-3">Laboratoire</div>
+                        <div class="flex items-center p-3 rounded-none bg-yellow-50 border border-yellow-200">
+                            <div class="w-6 h-6 bg-yellow-500 rounded-none flex items-center justify-center mr-3">
+                                <i class="ri-flask-line text-white text-sm"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-sm font-medium text-yellow-700">Lab: Reconnaissance complète</h4>
+                                <p class="text-xs text-gray-600">Environnement virtuel • 2h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ressources -->
+                    <div class="mt-6">
+                        <div class="text-xs font-semibold text-gray-600 uppercase tracking-wider mb-3">Ressources</div>
+                        <div class="space-y-2">
+                            <button id="resource-pdf-btn" class="w-full flex items-center p-3 rounded-none hover:bg-gray-50 hover:text-black transition-colors text-left focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 border border-transparent hover:border-gray-200">
+                                <i class="ri-file-pdf-line text-red-500 mr-3"></i>
+                                <span class="text-sm text-gray-700">Guide Nmap.pdf</span>
+                            </button>
+                            <button id="resource-scripts-btn" class="w-full flex items-center p-3 rounded-none hover:bg-gray-50 hover:text-black transition-colors text-left focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 border border-transparent hover:border-gray-200">
+                                <i class="ri-code-line text-blue-600 mr-3"></i>
+                                <span class="text-sm text-gray-700">Scripts personnalisés</span>
+                            </button>
+                            <button id="resource-links-btn" class="w-full flex items-center p-3 rounded-none hover:bg-gray-50 hover:text-black transition-colors text-left focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 border border-transparent hover:border-gray-200">
+                                <i class="ri-links-line text-green-600 mr-3"></i>
+                                <span class="text-sm text-gray-700">Liens utiles</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Contenu principal -->
+        <main class="flex-1 flex flex-col overflow-hidden">
+            <!-- Barre de progression de la leçon -->
+            <div class="bg-white border-b border-gray-100 px-6 py-3 sticky top-14 z-10">
+                <div class="flex items-center justify-between">
+                    <h3 id="lesson-title" class="text-lg font-semibold text-gray-900">Leçon 3: Scanning et énumération</h3>
+                    <div class="flex items-center space-x-4">
+                        <div id="lesson-progress-text" class="text-sm text-gray-600">35% terminé</div>
+                        <div class="w-32 bg-gray-200 rounded-none h-2">
+                            <div id="lesson-progress-bar" class="bg-black h-2 rounded-none" style="width: 35%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contenu de la leçon -->
+            <div class="flex-1 overflow-y-auto p-6 lg:p-8">
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Section théorique -->
+                    <section>
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">3.2 Techniques de scanning avancées</h4>
+                        <div class="prose max-w-none">
+                            <p class="text-gray-700 leading-relaxed mb-6">
+                                Le scanning réseau est une étape cruciale de la reconnaissance active. Il permet d'identifier les services 
+                                actifs, les ports ouverts et les vulnérabilités potentielles sur les systèmes cibles.
+                            </p>
+
+                            <div class="bg-gray-50 border border-gray-200 rounded-none p-4 mb-6">
+                                <div class="flex items-start space-x-3">
+                                    <i class="ri-lightbulb-line text-black text-xl mt-1"></i>
+                                    <div>
+                                        <h5 class="text-gray-900 font-semibold mb-2">Point clé</h5>
+                                        <p class="text-gray-700 text-sm">
+                                            Toujours respecter les règles d'engagement et obtenir les autorisations nécessaires 
+                                            avant d'effectuer des scans sur des systèmes qui ne vous appartiennent pas.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h5 class="text-lg font-semibold text-gray-900 mb-3">Types de scans Nmap</h5>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                                <div class="bg-white border border-gray-200 rounded-none p-4 hover:shadow-sm transition-shadow">
+                                    <h6 class="text-gray-900 font-medium mb-2">TCP SYN Scan (-sS)</h6>
+                                    <p class="text-gray-600 text-sm">Scan furtif qui n'établit pas de connexion complète</p>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-none p-4 hover:shadow-sm transition-shadow">
+                                    <h6 class="text-gray-900 font-medium mb-2">TCP Connect (-sT)</h6>
+                                    <p class="text-gray-600 text-sm">Scan complet avec établissement de connexion</p>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-none p-4 hover:shadow-sm transition-shadow">
+                                    <h6 class="text-gray-900 font-medium mb-2">UDP Scan (-sU)</h6>
+                                    <p class="text-gray-600 text-sm">Scan des ports UDP, plus lent mais important</p>
+                                </div>
+                                <div class="bg-white border border-gray-200 rounded-none p-4 hover:shadow-sm transition-shadow">
+                                    <h6 class="text-gray-900 font-medium mb-2">FIN Scan (-sF)</h6>
+                                    <p class="text-gray-600 text-sm">Scan furtif utilisant des paquets FIN</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Section pratique -->
+                    <section>
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">Démonstration pratique</h4>
+                        
+                        <!-- Terminal interactif -->
+                        <div class="terminal-window rounded-none p-4 mb-6 shadow-sm">
+                            <div class="flex items-center space-x-2 mb-4">
+                                <div class="w-3 h-3 bg-red-500 rounded-none"></div>
+                                <div class="w-3 h-3 bg-yellow-500 rounded-none"></div>
+                                <div class="w-3 h-3 bg-green-500 rounded-none"></div>
+                                <span class="text-gray-600 text-sm ml-4">Terminal - Kali Linux</span>
+                            </div>
+                            
+                            <div class="font-mono text-sm space-y-2 text-gray-800">
+                                <div class="flex">
+                                    <span class="text-gray-900">┌──(</span><span class="text-blue-600">kali㉿kali</span><span class="text-gray-900">)-[</span><span class="text-gray-800">~</span><span class="text-gray-900">]</span>
+                                </div>
+                                <div class="flex">
+                                    <span class="text-gray-900">└─$ </span>
+                                    <span class="text-gray-800">nmap -sS -sV -O 192.168.1.100</span>
+                                </div>
+                                <div class="text-gray-600 mt-4">
+                                    <div>Starting Nmap 7.94 ( https://nmap.org ) at 2025-09-11 14:30 CEST</div>
+                                    <div>Nmap scan report for target.local (192.168.1.100)</div>
+                                    <div>Host is up (0.0012s latency).</div>
+                                    <div class="mt-2">
+                                        <div class="text-gray-900">PORT     STATE SERVICE VERSION</div>
+                                        <div>22/tcp   open  ssh     OpenSSH 8.9p1</div>
+                                        <div>80/tcp   open  http    Apache httpd 2.4.52</div>
+                                        <div>443/tcp  open  https   Apache httpd 2.4.52</div>
+                                        <div>3306/tcp open  mysql   MySQL 8.0.32</div>
+                                    </div>
+                                    <div class="mt-2">
+                                        <div>OS details: Linux 5.15 - 6.1</div>
+                                        <div>Network Distance: 1 hop</div>
+                                    </div>
+                                    <div class="mt-2">
+                                        <div>Nmap done: 1 IP address (1 host up) scanned in 12.34 seconds</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Explication du résultat -->
+                        <div class="bg-white border border-gray-200 rounded-none p-4 mb-6">
+                            <h5 class="text-gray-900 font-semibold mb-3">Analyse du résultat</h5>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex items-start space-x-3">
+                                    <i class="ri-arrow-right-s-line text-black mt-0.5"></i>
+                                    <div>
+                                        <span class="text-gray-900 font-medium">Port 22 (SSH):</span>
+                                        <span class="text-gray-700"> Service d'administration à distance, version récente</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <i class="ri-arrow-right-s-line text-black mt-0.5"></i>
+                                    <div>
+                                        <span class="text-gray-900 font-medium">Ports 80/443 (HTTP/HTTPS):</span>
+                                        <span class="text-gray-700"> Serveur web Apache, à investiguer davantage</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start space-x-3">
+                                    <i class="ri-arrow-right-s-line text-yellow-600 mt-0.5"></i>
+                                    <div>
+                                        <span class="text-yellow-700 font-medium">Port 3306 (MySQL):</span>
+                                        <span class="text-gray-700"> Base de données exposée, potentiel point d'entrée</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Exercice interactif -->
+                    <section>
+                        <h4 class="text-xl font-bold text-gray-900 mb-4">Exercice pratique</h4>
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-none p-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-yellow-500 rounded-none flex items-center justify-center">
+                                    <i class="ri-code-line text-white"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h5 class="text-yellow-700 font-semibold mb-2">Défi: Scan personnalisé</h5>
+                                    <p class="text-gray-700 mb-4">
+                                        Créez une commande Nmap pour scanner les 1000 ports les plus courants sur la cible 
+                                        10.0.0.50, en mode furtif, avec détection de version et de système d'exploitation.
+                                    </p>
+                                    
+                                    <div class="code-block rounded-none p-4 mb-4">
+                                        <div class="font-mono text-sm">
+                                            <div class="text-gray-500 mb-2"># Votre commande ici:</div>
+                                            <input type="text" 
+                                                   id="nmap-command" 
+                                                   class="w-full bg-transparent border-none outline-none text-gray-900 placeholder-gray-400" 
+                                                   placeholder="nmap ...">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex space-x-3">
+                                        <button id="check-command" class="bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
+                                            Vérifier
+                                        </button>
+                                        <button id="show-hint" class="border border-gray-300 text-gray-700 px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-50 transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
+                                            Indice
+                                        </button>
+                                    </div>
+                                    
+                                    <div id="command-feedback" class="mt-4 hidden"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Navigation -->
+                    <div class="flex items-center justify-between pt-8 border-t border-gray-100">
+                        <button id="prev-lesson" class="flex items-center space-x-2 text-gray-600 hover:text-black transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 px-3 py-2 rounded-none" aria-label="Leçon précédente">
+                            <i class="ri-arrow-left-line"></i>
+                            <span>Leçon précédente</span>
+                        </button>
+                        
+                        <div class="flex items-center space-x-4">
+                            <button id="mark-complete" class="bg-black text-white px-6 py-2 rounded-none font-medium hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2" aria-label="Marquer la leçon comme terminée">
+                                Marquer comme terminé
+                            </button>
+                            <button id="next-lesson" class="flex items-center space-x-2 text-gray-600 hover:text-black transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 px-3 py-2 rounded-none" aria-label="Leçon suivante">
+                                <span>Leçon suivante</span>
+                                <i class="ri-arrow-right-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Notes flottantes -->
+    <div id="notes-panel" class="fixed right-4 top-20 w-80 bg-white border border-gray-200 rounded-none shadow-xl hidden">
+        <div class="p-4 border-b border-gray-200">
+            <div class="flex items-center justify-between">
+                <h3 class="text-gray-900 font-semibold">Mes notes</h3>
+                <button id="close-notes" class="text-gray-600 hover:text-black">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+        </div>
+        <div class="p-4">
+            <textarea id="lesson-notes" 
+                      class="w-full h-40 bg-white border border-gray-300 rounded-none p-3 text-gray-700 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2" 
+                      placeholder="Ajoutez vos notes sur cette leçon..."></textarea>
+            <button class="mt-3 bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
+                Sauvegarder
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Exercice interactif
+        document.getElementById('check-command').addEventListener('click', function() {
+            const command = document.getElementById('nmap-command').value.trim();
+            const feedback = document.getElementById('command-feedback');
+            
+            if (command.includes('-sS') && command.includes('-sV') && command.includes('-O') && command.includes('10.0.0.50')) {
+                feedback.className = 'mt-4 p-3 bg-gray-50 border border-gray-200 rounded-none';
+                feedback.innerHTML = `
+                    <div class="flex items-start space-x-2">
+                        <i class="ri-check-line text-black text-lg mt-0.5"></i>
+                        <div>
+                            <div class="text-gray-900 font-medium">Excellent !</div>
+                            <div class="text-gray-700 text-sm">Votre commande est correcte. Vous avez bien inclus le scan SYN (-sS), la détection de version (-sV) et du système d'exploitation (-O).</div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                feedback.className = 'mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-none';
+                feedback.innerHTML = `
+                    <div class="flex items-start space-x-2">
+                        <i class="ri-error-warning-line text-yellow-600 text-lg mt-0.5"></i>
+                        <div>
+                            <div class="text-yellow-700 font-medium">Pas tout à fait...</div>
+                            <div class="text-gray-700 text-sm">Vérifiez que vous avez inclus les options -sS (scan SYN), -sV (détection de version), -O (détection OS) et la bonne adresse IP.</div>
+                        </div>
+                    </div>
+                `;
+            }
+            feedback.classList.remove('hidden');
+        });
+
+        document.getElementById('show-hint').addEventListener('click', function() {
+            const feedback = document.getElementById('command-feedback');
+            feedback.className = 'mt-4 p-3 bg-blue-50 border border-blue-200 rounded-none';
+            feedback.innerHTML = `
+                <div class="flex items-start space-x-2">
+                    <i class="ri-lightbulb-line text-blue-600 text-lg mt-0.5"></i>
+                    <div>
+                        <div class="text-blue-700 font-medium">Indice</div>
+                        <div class="text-gray-700 text-sm">La commande devrait ressembler à: <code class="text-gray-900">nmap -sS -sV -O 10.0.0.50</code></div>
+                    </div>
+                </div>
+            `;
+            feedback.classList.remove('hidden');
+        });
+
+        // Marquer comme terminé
+        document.getElementById('mark-complete').addEventListener('click', function() {
+            alert('Leçon marquée comme terminée ! Progression sauvegardée.');
+            // Ici vous pourriez envoyer les données au serveur
+        });
+
+        // Panel de notes
+        document.getElementById('settings-btn').addEventListener('click', function() {
+            document.getElementById('notes-panel').classList.toggle('hidden');
+        });
+
+        document.getElementById('close-notes').addEventListener('click', function() {
+            document.getElementById('notes-panel').classList.add('hidden');
+        });
+
+        // Sauvegarde automatique des notes
+        let notesTimeout;
+        document.getElementById('lesson-notes').addEventListener('input', function() {
+            clearTimeout(notesTimeout);
+            notesTimeout = setTimeout(() => {
+                console.log('Notes sauvegardées automatiquement');
+            }, 2000);
+        });
+
+        // Progression automatique
+        let progressInterval = setInterval(() => {
+            // Simulation de progression basée sur le temps passé
+            console.log('Progression mise à jour');
+        }, 30000);
+        
+        // --- Rendre tous les boutons/éléments interactifs fonctionnels ---
+        (function() {
+            const $ = (id) => document.getElementById(id);
+            const on = (el, ev, fn) => { if (el) el.addEventListener(ev, fn); };
+
+            // Leçons: état courant + mise à jour de l'entête
+            const lessons = {
+                1: { title: 'Leçon 1: Introduction à la reconnaissance', percent: 100, text: '100% terminé' },
+                2: { title: 'Leçon 2: OSINT et collecte passive', percent: 100, text: '100% terminé' },
+                3: { title: 'Leçon 3: Scanning et énumération', percent: 35, text: '35% terminé' },
+            };
+            let currentLesson = 3;
+
+            const titleEl = $('lesson-title');
+            const progressTextEl = $('lesson-progress-text');
+            const progressBarEl = $('lesson-progress-bar');
+            const lessonEls = [ $('lesson-1'), $('lesson-2'), $('lesson-3') ];
+
+            function setLesson(n) {
+                if (!lessons[n]) return;
+                currentLesson = n;
+                // Mettre à jour l'entête
+                if (titleEl) titleEl.textContent = lessons[n].title;
+                if (progressTextEl) progressTextEl.textContent = lessons[n].text;
+                if (progressBarEl) progressBarEl.style.width = lessons[n].percent + '%';
+
+                // Mettre à jour l'état visuel des éléments de leçon
+                lessonEls.forEach((el, idx) => {
+                    if (!el) return;
+                    const i = idx + 1;
+                    el.classList.remove('bg-gray-50', 'bg-gray-100');
+                    el.classList.add(i === n ? 'bg-gray-100' : 'bg-gray-50');
+                    el.setAttribute('aria-current', i === n ? 'true' : 'false');
+                });
+            }
+
+            // Click et clavier sur les éléments de leçon
+            lessonEls.forEach((el, idx) => {
+                if (!el) return;
+                const i = idx + 1;
+                on(el, 'click', () => setLesson(i));
+                on(el, 'keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setLesson(i);
+                    }
+                });
+            });
+
+            // Précédent / Suivant
+            on($('prev-lesson'), 'click', () => setLesson(Math.max(1, currentLesson - 1)));
+            on($('next-lesson'), 'click', () => setLesson(Math.min(3, currentLesson + 1)));
+
+            // Ressources: simulation d'action (ouvrir/télécharger)
+            on($('resource-pdf-btn'), 'click', () => {
+                alert('Téléchargement du fichier « Guide Nmap.pdf » en cours...');
+            });
+            on($('resource-scripts-btn'), 'click', () => {
+                alert('Ouverture des scripts personnalisés...');
+            });
+            on($('resource-links-btn'), 'click', () => {
+                window.open('https://nmap.org', '_blank');
+            });
+
+            // Initialiser l'état (rester sur la leçon 3 par défaut)
+            setLesson(currentLesson);
+        })();
+    </script>
+</body>
+</html>

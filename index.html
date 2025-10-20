@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecBj.tech - Plateforme béninoise de formation et certification en cybersécurité</title>
+    <meta name="description" content="Première plateforme béninoise de certification en cybersécurité. 5 certifications reconnues : BCFA, BSCP, CBEH, BPCP, BCMS. Formation 100% en ligne avec experts locaux.">
+    <meta name="keywords" content="cybersécurité, Bénin, certification, formation, BCFA, BSCP, CBEH, BPCP, BCMS, sécurité informatique">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://secbj.tech/">
+    <meta property="og:title" content="SecBj.tech - Certifications Cybersécurité Bénin">
+    <meta property="og:description" content="Première plateforme béninoise de certification en cybersécurité. 5 certifications reconnues avec formation 100% en ligne.">
+    <meta property="og:image" content="https://secbj.tech/assets/Section%20Hero.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://secbj.tech/">
+    <meta property="twitter:title" content="SecBj.tech - Certifications Cybersécurité Bénin">
+    <meta property="twitter:description" content="Première plateforme béninoise de certification en cybersécurité. 5 certifications reconnues avec formation 100% en ligne.">
+    <meta property="twitter:image" content="https://secbj.tech/assets/Section%20Hero.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto">
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-900 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors whitespace-nowrap">
+                            Inscription
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="md:hidden bg-white border-t border-gray-200 px-4 py-4 space-y-2 hidden">
+                <a href="index.html" class="block text-gray-900 hover:text-black px-3 py-2 text-sm font-medium">Accueil</a>
+                <a href="catalogue.html" class="block text-gray-600 hover:text-black px-3 py-2 text-sm font-medium">Catalogue</a>
+                <a href="a-propos.html" class="block text-gray-600 hover:text-black px-3 py-2 text-sm font-medium">À propos</a>
+                <a href="contact.html" class="block text-gray-600 hover:text-black px-3 py-2 text-sm font-medium">Contact</a>
+                <a href="inscription.html" class="w-full bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                    Inscription
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center bg-white overflow-hidden">
+        
+        <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Image principale -->
+                <div class="flex justify-center lg:justify-start">
+                    <img src="assets/Section Hero.png" alt="Illustration cybersécurité - Formation et certification SecBj.tech" class="w-full h-auto rounded-none object-contain">
+                </div>
+                
+                <div class="text-left lg:order-last">
+                    <div class="inline-flex items-center px-4 py-2 bg-gray-100 rounded-none text-sm text-black font-medium mb-6">
+                        <i class="ri-shield-check-line w-4 h-4 flex items-center justify-center mr-2"></i>
+                        Certifié • Reconnu • Excellence
+                    </div>
+                    
+                    <h1 class="text-3xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+                        Plateforme béninoise de 
+                        <span class="text-black font-bold">formation</span> et 
+                        <span class="text-black font-bold">certification</span> 
+                        en cybersécurité
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed max-w-xl">
+                        Développez vos compétences en cybersécurité avec nos cinq certifications béninoises. 
+                        Formation de qualité adaptée au contexte béninois.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="catalogue.html" class="bg-black text-white px-6 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors text-center block">
+                            Nos certifications
+                        </a>
+                        <a href="a-propos.html" class="border border-gray-300 text-gray-700 px-6 py-3 rounded-none font-medium hover:border-black hover:text-black transition-colors text-center block">
+                            En savoir plus
+                        </a>
+                    </div>
+                    
+                    <div class="flex items-center mt-8 space-x-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-black">500+</div>
+                            <div class="text-xs text-gray-600">Certifiés</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-black">5</div>
+                            <div class="text-xs text-gray-600">Certifications</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-black">98%</div>
+                            <div class="text-xs text-gray-600">Réussite</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Certifications -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Nos Certifications Béninoises</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Cinq parcours d'excellence conçus pour développer vos compétences en cybersécurité, 
+                    du niveau junior à l'expertise managériale.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 max-w-7xl mx-auto items-stretch">
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 h-full min-h-[20rem] flex flex-col">
+                    <img src="assets/Image BCSJ.png" alt="Certification BCSJ - Benin Cyber Security Junior" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">BCSJ</h3>
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">Benin Cyber Security Junior</h4>
+                    <p class="text-gray-600 mb-4 leading-relaxed text-sm flex-grow">
+                        Niveau d’entrée, pour les débutants, introduction aux bases de la cybersécurité.
+                    </p>
+                    <div class="flex items-center justify-between mb-4 text-xs">
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-time-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            40h
+                        </div>
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-bar-chart-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            Niveau d’entrée
+                        </div>
+                    </div>
+                    <a href="bcfa.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        En savoir plus
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 h-full min-h-[20rem] flex flex-col">
+                    <img src="assets/Image CNSA.png" alt="Certification CNSA - Certified Network Security Analyst" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CNSA</h3>
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">Certified Network Security Analyst</h4>
+                    <p class="text-gray-600 mb-4 leading-relaxed text-sm flex-grow">
+                        Niveau intermédiaire, axé sur l’analyse, la surveillance et la détection.
+                    </p>
+                    <div class="flex items-center justify-between mb-4 text-xs">
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-time-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            60h
+                        </div>
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-bar-chart-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            Intermédiaire
+                        </div>
+                    </div>
+                    <a href="bscp.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        En savoir plus
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 h-full min-h-[20rem] flex flex-col">
+                    <img src="assets/Image BCPT.png" alt="Certification BCPT - Benin Certified Penetration Tester" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">BCPT</h3>
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">Benin Certified Penetration Tester</h4>
+                    <p class="text-gray-600 mb-4 leading-relaxed text-sm flex-grow">
+                        Niveau avancé, spécialisé en pentesting et évaluation de vulnérabilités.
+                    </p>
+                    <div class="flex items-center justify-between mb-4 text-xs">
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-time-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            90h
+                        </div>
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-bar-chart-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            Avancé
+                        </div>
+                    </div>
+                    <a href="bpcp.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        En savoir plus
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 h-full min-h-[20rem] flex flex-col">
+                    <img src="assets/Image CISM.png" alt="Certification CISM - Certified Information Security Manager" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CISM</h3>
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">Certified Information Security Manager – Benin</h4>
+                    <p class="text-gray-600 mb-4 leading-relaxed text-sm flex-grow">
+                        Niveau management, gouvernance, conformité, pilotage stratégique.
+                    </p>
+                    <div class="flex items-center justify-between mb-4 text-xs">
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-time-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            50h
+                        </div>
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-bar-chart-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            Management
+                        </div>
+                    </div>
+                    <a href="bcms.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        En savoir plus
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 h-full min-h-[20rem] flex flex-col">
+                    <img src="assets/Image CEHB.png" alt="Certification CEHB - Certified Ethical Hacker Benin" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">CEHB</h3>
+                    <h4 class="text-sm font-medium text-gray-700 mb-2">Certified Ethical Hacker – Benin</h4>
+                    <p class="text-gray-600 mb-4 leading-relaxed text-sm flex-grow">
+                        Spécialisation éthique, offensive et défensive, reconnaissance internationale.
+                    </p>
+                    <div class="flex items-center justify-between mb-4 text-xs">
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-time-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            80h
+                        </div>
+                        <div class="flex items-center text-gray-500">
+                            <i class="ri-bar-chart-line w-3 h-3 flex items-center justify-center mr-1"></i>
+                            Spécialisation
+                        </div>
+                    </div>
+                    <a href="cbeh.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        En savoir plus
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pourquoi choisir -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Pourquoi choisir SecBj.tech ?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Une plateforme de formation dédiée au développement des compétences en cybersécurité au Bénin.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <img src="assets/Image Certifications.png" alt="Certifications reconnues SecBj.tech" class="w-full h-40 rounded-none mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Certifications Reconnues</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Nos certifications béninoises offrent une formation structurée et adaptée 
+                        aux besoins du marché béninois et ouest-africain.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <img src="assets/Image Experts.png" alt="Experts béninois en cybersécurité" class="w-full h-40 rounded-none mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Experts Locaux</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Formez-vous avec les meilleurs experts béninois en cybersécurité, 
+                        alliant expertise internationale et connaissance du contexte local.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <img src="assets/Image Innovation.png" alt="Innovation en cybersécurité" class="w-full h-40 rounded-none mx-auto mb-6 object-cover">
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Innovation Continue</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Programmes régulièrement mis à jour selon les dernières menaces 
+                        et technologies de cybersécurité du marché.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Nos Événements -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Nos Événements</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Participez à nos conférences, ateliers et formations pour rester à la pointe de la cybersécurité.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Événement 1.png" alt="Événement cybersécurité SecBj.tech" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">15 Octobre 2025</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cybersécurité & IA</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Conférence sur l'impact de l'intelligence artificielle dans la cybersécurité moderne.
+                    </p>
+                    <a href="evenements.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Atelier Pentest.png" alt="Atelier pentest SecBj.tech" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">22 Octobre 2025</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Atelier Pentest</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Atelier pratique d'initiation aux tests d'intrusion et à l'audit de sécurité.
+                    </p>
+                    <a href="evenements.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        S'inscrire
+                    </a>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Forum Cybersécurité.png" alt="Forum cybersécurité SecBj.tech" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">5 Novembre 2025</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Forum Cybersécurité</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Rencontre entre professionnels et étudiants en cybersécurité au Bénin.
+                    </p>
+                    <a href="evenements.html" class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors text-center block">
+                        S'inscrire
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="evenements.html" class="bg-black text-white px-8 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                    Voir tous nos événements
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">À Propos de SecBj.tech</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Une plateforme béninoise dédiée à la formation et à la certification 
+                    en cybersécurité. Notre mission est de développer les compétences locales pour 
+                    répondre aux défis croissants de la sécurité numérique.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="bg-gray-100 p-8 rounded-none">
+                    <img src="assets/Image Vision.png" alt="Vision SecBj.tech pour l'Afrique" class="w-full h-48 rounded-none mb-6 object-cover">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Notre Vision</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Faire du Bénin un hub régional d'excellence en cybersécurité, en formant 
+                        des professionnels capables de protéger et sécuriser l'écosystème numérique 
+                        ouest-africain.
+                    </p>
+                    <div class="flex items-center text-black font-medium mb-6">
+                        <i class="ri-arrow-right-line mr-2"></i>
+                        Excellence • Innovation • Impact Local
+                    </div>
+                    
+                    <a href="equipe.html" class="inline-flex items-center bg-black text-white px-6 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                        <i class="ri-team-line mr-2"></i>
+                        Notre Équipe
+                        <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">À Propos de SecBj.tech</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        SecBj.tech est une plateforme béninoise dédiée à la formation et à la certification 
+                        en cybersécurité. Notre mission est de développer les compétences locales pour 
+                        répondre aux défis croissants de la sécurité numérique.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Nous proposons cinq certifications béninoises progressives, conçues par des experts 
+                        locaux et alignées sur les standards internationaux, pour former la prochaine 
+                        génération de professionnels en cybersécurité au Bénin.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-black mb-2">2025</div>
+                            <div class="text-sm text-gray-600">Année de création</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-black mb-2">500+</div>
+                            <div class="text-sm text-gray-600">Étudiants formés</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-black mb-2">5</div>
+                            <div class="text-sm text-gray-600">Certifications Béninoises</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-black mb-2">98%</div>
+                            <div class="text-sm text-gray-600">Taux de réussite</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Blog -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Blog & Actualités</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Découvrez les dernières tendances, conseils et analyses en cybersécurité.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Article 1.png" alt="Article cybersécurité fondamentaux" class="w-full h-32 rounded-none object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-3">8 Septembre 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Les menaces cybernétiques en Afrique de l'Ouest : État des lieux 2025
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Analyse complète des principales cybermenaces qui touchent la région ouest-africaine 
+                            et les stratégies de défense adaptées au contexte local.
+                        </p>
+                        <a href="article-menaces-afrique-ouest.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Article 2.png" alt="Article formation cybersécurité" class="w-full h-32 rounded-none object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-3">30 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Sensibilisation cybersécurité : Former vos équipes
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Guide pratique pour mettre en place un programme de sensibilisation cybersécurité 
+                            efficace et former vos collaborateurs aux bonnes pratiques.
+                        </p>
+                        <a href="article-sensibilisation-cybersecurite.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Article 3.png" alt="Article pentest introduction" class="w-full h-32 rounded-none object-cover">
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-3">28 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Pentest 101 : Introduction aux tests d'intrusion
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Découvrez les fondamentaux des tests d'intrusion, les outils essentiels 
+                            et les méthodologies utilisées par les professionnels.
+                        </p>
+                        <a href="article-pentest-101.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center">
+                <a href="blog.html" class="bg-black text-white px-8 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                    Lire tous nos articles
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Prêt à devenir un expert en cybersécurité ?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Rejoignez la communauté des professionnels certifiés SecBj.tech et contribuez 
+                à la protection de l'espace numérique béninois.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="catalogue.html" class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap text-center block">
+                    Commencer maintenant
+                </a>
+                <a href="contact.html" class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    Nous contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                <!-- Logo et description -->
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-12 w-auto filter invert brightness-0">
+                    <p class="text-gray-400 text-sm text-center md:text-left max-w-xs">
+                        Plateforme béninoise de cybersécurité
+                    </p>
+                </div>
+                
+                <!-- Liens utiles -->
+                <div class="text-center">
+                    <div class="flex flex-wrap justify-center gap-6 text-sm mb-3">
+                        <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-400 hover:text-white transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-400 hover:text-white transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                        <a href="inscription.html" class="text-gray-400 hover:text-white transition-colors">Inscription</a>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm">
+                        <a href="politique-confidentialite.html" class="text-gray-400 hover:text-white transition-colors">Politique de confidentialité</a>
+                        <a href="conditions-utilisation.html" class="text-gray-400 hover:text-white transition-colors">Conditions d'utilisation</a>
+                    </div>
+                </div>
+                
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3">
+                    <a href="https://linkedin.com/company/secbj-tech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-linkedin-fill text-sm"></i>
+                    </a>
+                    <a href="https://twitter.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-twitter-fill text-sm"></i>
+                    </a>
+                    <a href="https://facebook.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-facebook-fill text-sm"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-6 pt-4 text-center">
+                <p class="text-gray-500 text-xs">
+                    © 2025 SecBj.tech. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les menaces cybernétiques en Afrique de l'Ouest : État des lieux 2025 - SecBj.tech</title>
+    <meta name="description" content="Analyse complète des principales cybermenaces qui touchent l'Afrique de l'Ouest en 2025 et stratégies de défense adaptées au contexte local.">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm">
+                <a href="index.html" class="text-gray-500 hover:text-black">Accueil</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <a href="blog.html" class="text-gray-500 hover:text-black">Blog</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <span class="text-gray-900">Les menaces cybernétiques en Afrique de l'Ouest</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <header class="mb-12">
+                <div class="w-16 h-16 flex items-center justify-center bg-gray-100 rounded-none mb-6">
+                    <i class="ri-shield-alert-line text-2xl text-black"></i>
+                </div>
+                <div class="text-sm text-gray-500 mb-4">8 Septembre 2025 • Analyse • 8 min de lecture</div>
+                <h1 class="text-4xl font-bold text-gray-900 mb-6">
+                    Les menaces cybernétiques en Afrique de l'Ouest : État des lieux 2025
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    L'Afrique de l'Ouest fait face à une recrudescence des cyberattaques ciblant particulièrement 
+                    le secteur bancaire et les infrastructures critiques. Cette analyse complète examine les principales 
+                    menaces qui touchent la région et propose des stratégies de défense adaptées au contexte local.
+                </p>
+            </header>
+
+            <div class="prose prose-lg max-w-none">
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Un paysage de menaces en évolution</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    L'année 2025 marque un tournant dans le paysage cybernétique de l'Afrique de l'Ouest. Avec la digitalisation 
+                    accélérée des services financiers et gouvernementaux, la région attire de plus en plus l'attention des 
+                    cybercriminels internationaux. Les attaques ont augmenté de 340% par rapport à 2023, selon les dernières 
+                    données de l'Union Économique et Monétaire Ouest Africaine (UEMOA).
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Les secteurs les plus visés</h3>
+                <ul class="list-disc list-inside text-gray-700 mb-6 space-y-2">
+                    <li><strong>Secteur bancaire :</strong> 45% des attaques recensées</li>
+                    <li><strong>Administrations publiques :</strong> 28% des incidents</li>
+                    <li><strong>Télécommunications :</strong> 15% des cyberattaques</li>
+                    <li><strong>Énergie et infrastructures :</strong> 12% des cas signalés</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Types de menaces prédominantes</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">1. Ransomware ciblé</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les attaques par ransomware ont particulièrement touché les institutions financières béninoises, 
+                    sénégalaises et ivoiriennes. Les groupes criminels adaptent leurs stratégies aux spécificités 
+                    locales, exploitant notamment les vulnérabilités des systèmes de paiement mobile largement 
+                    utilisés dans la région.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">2. Fraude au président (BEC)</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les attaques de type "Business Email Compromise" (BEC) représentent 30% des incidents signalés. 
+                    Ces attaques exploitent les relations hiérarchiques traditionnelles et la confiance accordée 
+                    aux autorités, particulièrement présentes dans la culture d'entreprise ouest-africaine.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">3. Attaques sur les infrastructures critiques</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les réseaux électriques et de télécommunications font l'objet d'attaques sophistiquées visant 
+                    à perturber les services essentiels. Ces attaques révèlent les vulnérabilités des systèmes 
+                    industriels souvent mal protégés.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Facteurs de vulnérabilité régionaux</h2>
+                
+                <div class="bg-gray-50 p-6 rounded-none border-l-4 border-black mb-8">
+                    <h4 class="font-semibold text-gray-900 mb-3">Points de faiblesse identifiés :</h4>
+                    <ul class="text-gray-700 space-y-2">
+                        <li>• Manque de personnel qualifié en cybersécurité</li>
+                        <li>• Infrastructures technologiques vieillissantes</li>
+                        <li>• Absence de cadres réglementaires harmonisés</li>
+                        <li>• Sensibilisation insuffisante aux risques cyber</li>
+                        <li>• Coopération limitée entre pays de la région</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Stratégies de défense adaptées</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Renforcement des capacités humaines</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    La formation de professionnels locaux en cybersécurité constitue la priorité absolue. 
+                    Les programmes de certification comme ceux proposés par SecBj.tech permettent de développer 
+                    une expertise adaptée aux défis régionaux tout en respectant les standards internationaux.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Coopération régionale renforcée</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    La mise en place d'un centre régional de veille et de réponse aux incidents (CERT) 
+                    ouest-africain permettrait une meilleure coordination des efforts de défense et un 
+                    partage efficace des informations sur les menaces.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Adaptation technologique</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    L'implémentation de solutions de sécurité adaptées au contexte local, incluant la 
+                    protection des systèmes de paiement mobile et la sécurisation des infrastructures 
+                    critiques, doit être une priorité pour tous les acteurs économiques de la région.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Recommandations pour 2025</h2>
+                
+                <div class="bg-black text-white p-8 rounded-none mb-8">
+                    <h4 class="font-semibold mb-4">Plan d'action prioritaire :</h4>
+                    <ol class="space-y-3">
+                        <li><strong>1.</strong> Investir massivement dans la formation en cybersécurité</li>
+                        <li><strong>2.</strong> Harmoniser les réglementations nationales</li>
+                        <li><strong>3.</strong> Créer des partenariats public-privé pour la cyberdéfense</li>
+                        <li><strong>4.</strong> Développer des solutions technologiques locales</li>
+                        <li><strong>5.</strong> Sensibiliser massivement les utilisateurs finaux</li>
+                    </ol>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Conclusion</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    L'Afrique de l'Ouest se trouve à un carrefour critique en matière de cybersécurité. 
+                    Si les menaces s'intensifient, les opportunités de développement d'une expertise 
+                    locale forte sont également présentes. La réussite dépendra de la capacité des 
+                    acteurs régionaux à collaborer efficacement et à investir dans les compétences 
+                    humaines nécessaires pour faire face aux défis de demain.
+                </p>
+                
+                <p class="text-gray-700 leading-relaxed">
+                    SecBj.tech s'engage à accompagner cette transformation en proposant des formations 
+                    adaptées aux réalités locales et aux standards internationaux, contribuant ainsi 
+                    au renforcement de la résilience cybernétique de la région.
+                </p>
+            </div>
+
+            <!-- Author Info -->
+            <div class="mt-16 pt-8 border-t border-gray-200">
+                <div class="flex items-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-none flex items-center justify-center mr-4">
+                        <i class="ri-user-line text-2xl text-gray-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">Dr. Koffi MENSAH</h4>
+                        <p class="text-gray-600">Directeur Technique - SecBj.tech</p>
+                        <p class="text-sm text-gray-500">Expert en cybersécurité avec 15 ans d'expérience en Afrique de l'Ouest</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-gray-900 mb-8">Articles connexes</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <a href="article-certification-bisc.html" class="block bg-gray-50 p-6 rounded-none border border-gray-200 hover:border-black transition-colors">
+                        <h4 class="font-semibold text-gray-900 mb-2">Comment réussir sa certification BISC</h4>
+                        <p class="text-gray-600 text-sm">Guide complet pour maximiser vos chances de réussite</p>
+                    </a>
+                    <a href="article-pentest-101.html" class="block bg-gray-50 p-6 rounded-none border border-gray-200 hover:border-black transition-colors">
+                        <h4 class="font-semibold text-gray-900 mb-2">Pentest 101 : Introduction aux tests d'intrusion</h4>
+                        <p class="text-gray-600 text-sm">Découvrez les fondamentaux des tests d'intrusion</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">
+                Développez vos compétences en cybersécurité
+            </h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Rejoignez nos formations certifiantes pour devenir un expert en cybersécurité
+            </p>
+            <a href="catalogue.html" class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-50 transition-colors">
+                Découvrir nos certifications
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCFA : Fundamentals Associate</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">BSCP : Security Certified Practitioner</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CBEH : Certified Ethical Hacker</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BPCP : Penetration & Control Professional</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">BCMS : Cybersecurity Manager Standard</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors whitespace-nowrap">
+                            Inscription
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Inscription aux Certifications Béninoises</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Rejoignez la première plateforme béninoise de certification en cybersécurité. 
+                    <span class="font-semibold text-black">Formations 100% en ligne</span> avec accompagnement personnalisé.
+                </p>
+            </div>
+            
+            <!-- Avantages formations en ligne -->
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="text-center">
+                    <img src="assets/Icône En Ligne.png" alt="Formation en ligne" class="w-20 h-20 rounded-none mx-auto mb-4 object-cover">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">100% En Ligne</h3>
+                    <p class="text-gray-600">Étudiez à votre rythme depuis n'importe où avec une connexion internet</p>
+                </div>
+                
+                <div class="text-center">
+                    <img src="assets/Icône Horaires.png" alt="Horaires flexibles" class="w-20 h-20 rounded-none mx-auto mb-4 object-cover">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Horaires Flexibles</h3>
+                    <p class="text-gray-600">Accès 24h/24 aux cours et exercices pratiques</p>
+                </div>
+                
+                <div class="text-center">
+                    <img src="assets/Icône Support.png" alt="Support personnalisé" class="w-20 h-20 rounded-none mx-auto mb-4 object-cover">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Support Personnalisé</h3>
+                    <p class="text-gray-600">Accompagnement individuel par nos experts béninois</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire d'inscription -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50 p-8 rounded-none border border-gray-200">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Formulaire d'Inscription</h2>
+                
+                <form class="space-y-6">
+                    <!-- Informations personnelles -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="prenom" class="block text-sm font-medium text-gray-700 mb-2">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                        </div>
+                        <div>
+                            <label for="nom" class="block text-sm font-medium text-gray-700 mb-2">Nom *</label>
+                            <input type="text" id="nom" name="nom" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                        </div>
+                        <div>
+                            <label for="telephone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone *</label>
+                            <input type="tel" id="telephone" name="telephone" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                        </div>
+                    </div>
+                    
+                    <!-- Certification choisie -->
+                    <div>
+                        <label for="certification" class="block text-sm font-medium text-gray-700 mb-2">Certification souhaitée *</label>
+                        <select id="certification" name="certification" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                            <option value="">Choisissez une certification</option>
+                            <option value="bcfa">BCFA : Benin Cybersecurity Fundamentals Associate (40h - 75 000 FCFA)</option>
+                            <option value="bscp">BSCP : Benin Security Certified Practitioner (60h - 120 000 FCFA)</option>
+                            <option value="cbeh">CBEH : Certified Beninese Ethical Hacker (80h - 150 000 FCFA)</option>
+                            <option value="bpcp">BPCP : Benin Penetration & Control Professional (90h - 180 000 FCFA)</option>
+                            <option value="bcms">BCMS : Benin Cybersecurity Manager Standard (50h - 100 000 FCFA)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Niveau d'expérience -->
+                    <div>
+                        <label for="niveau" class="block text-sm font-medium text-gray-700 mb-2">Niveau d'expérience en cybersécurité</label>
+                        <select id="niveau" name="niveau" 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                            <option value="">Sélectionnez votre niveau</option>
+                            <option value="debutant">Débutant (aucune expérience)</option>
+                            <option value="intermediaire">Intermédiaire (1-3 ans d'expérience)</option>
+                            <option value="avance">Avancé (3+ ans d'expérience)</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Profession -->
+                    <div>
+                        <label for="profession" class="block text-sm font-medium text-gray-700 mb-2">Profession actuelle</label>
+                        <input type="text" id="profession" name="profession" 
+                               placeholder="Ex: Développeur, Administrateur système, Étudiant..."
+                               class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black">
+                    </div>
+                    
+                    <!-- Motivation -->
+                    <div>
+                        <label for="motivation" class="block text-sm font-medium text-gray-700 mb-2">Pourquoi souhaitez-vous suivre cette formation ?</label>
+                        <textarea id="motivation" name="motivation" rows="4" 
+                                  placeholder="Décrivez vos objectifs et motivations..."
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-none focus:ring-2 focus:ring-black focus:border-black"></textarea>
+                    </div>
+                    
+                    <!-- Mode de paiement -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-4">Mode de paiement préféré</label>
+                        <div class="space-y-3">
+                            <label class="flex items-center">
+                                <input type="radio" name="paiement" value="mobile_money" class="mr-3">
+                                <span>Mobile Money (MTN Money, Moov Money)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="paiement" value="virement" class="mr-3">
+                                <span>Virement bancaire</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="paiement" value="echelonne" class="mr-3">
+                                <span>Paiement échelonné (2 ou 3 fois)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Conditions -->
+                    <div class="bg-white p-6 rounded-none border border-gray-300">
+                        <h3 class="font-semibold text-gray-900 mb-4">Conditions d'inscription</h3>
+                        <ul class="space-y-2 text-sm text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-green-600 mr-2 mt-0.5"></i>
+                                Formation 100% en ligne avec accès illimité pendant 12 mois
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-green-600 mr-2 mt-0.5"></i>
+                                Support technique et pédagogique inclus
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-green-600 mr-2 mt-0.5"></i>
+                                Certificat officiel béninois délivré après réussite de l'examen
+                            </li>
+                            <li class="flex items-start">
+                                <i class="ri-check-line text-green-600 mr-2 mt-0.5"></i>
+                                Possibilité de repasser l'examen une fois gratuitement
+                            </li>
+                        </ul>
+                        
+                        <label class="flex items-start">
+                            <input type="checkbox" required class="mr-3 mt-1">
+                            <span class="text-sm text-gray-700">
+                                J'accepte les <a href="#" class="text-black underline">conditions générales</a> 
+                                et la <a href="#" class="text-black underline">politique de confidentialité</a> *
+                            </span>
+                        </label>
+                    </div>
+                    
+                    <!-- Bouton de soumission -->
+                    <div class="text-center">
+                        <button type="submit" 
+                                class="bg-black text-white px-12 py-4 rounded-none text-lg font-medium hover:bg-gray-800 transition-colors">
+                            Soumettre ma candidature
+                        </button>
+                        <p class="text-sm text-gray-600 mt-4">
+                            Vous recevrez un email de confirmation avec les détails de paiement dans les 24h.
+                        </p>
+                        
+                        <!-- Lien vers connexion -->
+                        <div class="mt-8 pt-6 border-t border-gray-300">
+                            <p class="text-gray-600 mb-3">Vous avez déjà un compte ?</p>
+                            <a href="connexion.html" 
+                               class="inline-flex items-center text-black font-medium hover:underline">
+                                <i class="ri-login-circle-line mr-2"></i>
+                                Se connecter
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section informations pratiques -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Informations Pratiques</h2>
+                <p class="text-xl text-gray-600">Tout ce que vous devez savoir sur nos formations en ligne</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                        <i class="ri-device-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Prérequis Techniques</h3>
+                    <ul class="text-gray-600 space-y-1 text-sm">
+                        <li>• Ordinateur ou tablette</li>
+                        <li>• Connexion internet stable</li>
+                        <li>• Navigateur web récent</li>
+                        <li>• Casque audio recommandé</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                        <i class="ri-calendar-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Planning</h3>
+                    <ul class="text-gray-600 space-y-1 text-sm">
+                        <li>• Sessions démarrent chaque lundi</li>
+                        <li>• Cours disponibles 24h/24</li>
+                        <li>• Webinaires en direct hebdomadaires</li>
+                        <li>• Examens programmés mensuellement</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                        <i class="ri-graduation-cap-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">Certification</h3>
+                    <ul class="text-gray-600 space-y-1 text-sm">
+                        <li>• Examen final en ligne surveillé</li>
+                        <li>• Note minimale : 70%</li>
+                        <li>• Certificat numérique vérifiable</li>
+                        <li>• Reconnaissance internationale</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Des questions sur l'inscription ?
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Notre équipe est là pour vous accompagner dans votre parcours de certification.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    Nous contacter
+                </a>
+                <a href="catalogue.html" class="border border-white text-white px-8 py-4 rounded-none text-lg font-medium hover:bg-white hover:text-black transition-colors whitespace-nowrap">
+                    Voir les certifications
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                <!-- Logo et description -->
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-12 w-auto filter invert brightness-0">
+                    <p class="text-gray-400 text-sm text-center md:text-left max-w-xs">
+                        Plateforme béninoise de cybersécurité
+                    </p>
+                </div>
+                
+                <!-- Liens utiles -->
+                <div class="text-center">
+                    <div class="flex flex-wrap justify-center gap-6 text-sm mb-3">
+                        <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-400 hover:text-white transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-400 hover:text-white transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                        <a href="inscription.html" class="text-gray-400 hover:text-white transition-colors">Inscription</a>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm">
+                        <a href="politique-confidentialite.html" class="text-gray-400 hover:text-white transition-colors">Politique de confidentialité</a>
+                        <a href="conditions-utilisation.html" class="text-gray-400 hover:text-white transition-colors">Conditions d'utilisation</a>
+                    </div>
+                </div>
+                
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3">
+                    <a href="https://linkedin.com/company/secbj-tech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-linkedin-fill text-sm"></i>
+                    </a>
+                    <a href="https://twitter.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-twitter-fill text-sm"></i>
+                    </a>
+                    <a href="https://facebook.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-facebook-fill text-sm"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-6 pt-4 text-center">
+                <p class="text-gray-500 text-xs">
+                    © 2025 SecBj.tech. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - SecBj.tech</title>
+    <meta name="description" content="Connectez-vous à votre compte SecBj.tech pour accéder à vos formations en cybersécurité et suivre votre progression.">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-md mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <div class="w-16 h-16 flex items-center justify-center bg-black rounded-none mb-6 mx-auto">
+                    <i class="ri-user-line text-2xl text-white"></i>
+                </div>
+                <h1 class="text-3xl font-bold text-gray-900 mb-4">Connexion</h1>
+                <p class="text-gray-600">
+                    Accédez à votre espace personnel et continuez votre formation en cybersécurité.
+                </p>
+            </div>
+            
+            <!-- Formulaire de connexion -->
+            <div class="bg-white p-8 rounded-none border border-gray-200">
+                <form class="space-y-6">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Adresse email</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors"
+                               placeholder="votre@email.com">
+                    </div>
+                    
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-gray-700 mb-2">Mot de passe</label>
+                        <div class="relative">
+                            <input type="password" id="password" name="password" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-none focus:outline-none focus:border-black transition-colors pr-12"
+                                   placeholder="••••••••">
+                            <button type="button" id="toggle-password" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                                <i class="ri-eye-line text-xl"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <label class="flex items-center">
+                            <input type="checkbox" class="mr-2 rounded-none">
+                            <span class="text-sm text-gray-600">Se souvenir de moi</span>
+                        </label>
+                        <a href="contact.html" class="text-sm text-black hover:underline">Mot de passe oublié ?</a>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full bg-black text-white py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                        Se connecter
+                    </button>
+                </form>
+                
+                <!-- Divider -->
+                <div class="relative my-8">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-gray-300"></div>
+                    </div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-2 bg-white text-gray-500">ou</span>
+                    </div>
+                </div>
+                
+                <!-- Lien vers inscription -->
+                <div class="text-center">
+                    <p class="text-gray-600 mb-4">Pas encore de compte ?</p>
+                    <a href="inscription.html" 
+                       class="w-full inline-block border border-black text-black py-3 px-4 rounded-none font-medium hover:bg-black hover:text-white transition-colors text-center">
+                        Créer un compte
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages de la connexion -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-gray-900 mb-8 text-center">Votre espace personnel</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4 mx-auto">
+                        <i class="ri-book-open-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Vos formations</h3>
+                    <p class="text-gray-600 text-sm">
+                        Accédez à tous vos cours et suivez votre progression en temps réel.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4 mx-auto">
+                        <i class="ri-award-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Vos certifications</h3>
+                    <p class="text-gray-600 text-sm">
+                        Consultez vos certificats obtenus et téléchargez-les en PDF.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4 mx-auto">
+                        <i class="ri-calendar-event-line text-xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Vos événements</h3>
+                    <p class="text-gray-600 text-sm">
+                        Gérez vos inscriptions aux webinaires et événements à venir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="w-16 h-16 flex items-center justify-center bg-black rounded-none mb-6 mx-auto">
+                <i class="ri-customer-service-line text-2xl text-white"></i>
+            </div>
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">Besoin d'aide ?</h2>
+            <p class="text-gray-600 mb-8">
+                Notre équipe support est disponible pour vous accompagner dans votre parcours de formation.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button id="contact-support-btn"
+                        class="bg-black text-white px-6 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                    Contacter le support
+                </button>
+                <a href="faq.html" 
+                   class="border border-black text-black px-6 py-3 rounded-none font-medium hover:bg-black hover:text-white transition-colors">
+                    FAQ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCSJ : Benin Cyber Security Junior</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">CNSA : Certified Network Security Analyst</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CEHB : Certified Ethical Hacker – Benin</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BCPT : Benin Certified Penetration Tester</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">CISM : Certified Information Security Manager – Benin</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Fonctionnalité affichage/masquage mot de passe
+        document.getElementById('toggle-password').addEventListener('click', function() {
+            const passwordInput = document.getElementById('password');
+            const icon = this.querySelector('i');
+            
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                icon.className = 'ri-eye-off-line text-xl';
+            } else {
+                passwordInput.type = 'password';
+                icon.className = 'ri-eye-line text-xl';
+            }
+        });
+
+        // Gestion du formulaire de connexion
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            if (!email || !password) {
+                alert('Veuillez remplir tous les champs obligatoires.');
+                return;
+            }
+            
+            // Vérification des identifiants de test
+            if (email === 'marie.adjovi@secbj.tech' && password === 'SecBj2025!') {
+                alert('Connexion réussie ! Redirection vers votre tableau de bord...');
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1500);
+            } else if (email === 'demo@secbj.tech' && password === 'demo123') {
+                alert('Connexion réussie ! Redirection vers votre tableau de bord...');
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1500);
+            } else {
+                alert('Identifiants incorrects. Utilisez:\n• marie.adjovi@secbj.tech / SecBj2025!\n• demo@secbj.tech / demo123');
+            }
+        });
+
+        // Bouton contacter le support déclenche le chatbot
+        document.getElementById('contact-support-btn').addEventListener('click', function() {
+            const chatbotPopup = document.getElementById('chatbot-popup');
+            if (chatbotPopup) {
+                chatbotPopup.classList.add('active');
+                // Focus sur l'input du chatbot
+                const chatbotInput = document.getElementById('chatbot-input');
+                if (chatbotInput) {
+                    setTimeout(() => chatbotInput.focus(), 100);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

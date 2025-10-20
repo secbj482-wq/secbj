@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEHB : Certified Ethical Hacker – Benin - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <button class="bg-black text-white px-6 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors whitespace-nowrap">
+                            Inscription
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center px-4 py-2 bg-white rounded-none text-sm text-black font-medium mb-6 border border-gray-200">
+                        <i class="ri-bug-line w-4 h-4 flex items-center justify-center mr-2"></i>
+                        Spécialisation éthique • Reconnaissance internationale
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-black mb-6">CEHB : Certified Ethical Hacker – Benin</h1>
+                    <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                        Spécialisation éthique, offensive et défensive, reconnaissance internationale
+                    </p>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Devenez un expert en audit de sécurité offensif.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button onclick="window.location.href='cours-cbeh.html'" class="bg-black text-white px-8 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors text-center block">
+                            Commencer la formation
+                        </button>
+                        <a href="catalogue.html" class="border border-gray-300 text-gray-700 px-8 py-3 rounded-none font-medium hover:border-black hover:text-black transition-colors text-center">
+                            Voir toutes les certifications
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Informations clés</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">Durée</span>
+                            <span class="font-medium">80 heures</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">Niveau</span>
+                            <span class="font-medium">Avancé</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">Prérequis</span>
+                            <span class="font-medium">CNSA recommandé</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">Prix</span>
+                            <span class="font-bold text-xl">350 000 FCFA</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-600">Prochaine session</span>
+                            <span class="font-medium">25 Novembre 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programme détaillé -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Programme de formation</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Formation intensive aux techniques de pentesting et d'exploitation éthique.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 1 : Reconnaissance et énumération</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">OSINT et collecte d'informations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Scanning de ports et services</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Énumération des services</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Fingerprinting et identification</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 2 : Exploitation de vulnérabilités</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Buffer overflow et exploitation mémoire</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Injection SQL et XSS</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Exploitation de services réseau</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Privilege escalation</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 3 : Post-exploitation</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Maintien de l'accès et persistance</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Pivoting et mouvement latéral</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Exfiltration de données</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Effacement de traces</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-none">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Module 4 : Reporting et méthodologie</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Méthodologies OWASP et NIST</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Rédaction de rapports techniques</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Présentation aux dirigeants</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="ri-check-line text-black mr-3 mt-1"></i>
+                            <span class="text-gray-700">Aspects légaux et éthiques</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Outils -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Outils et Technologies</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Maîtrisez les outils professionnels utilisés par les experts en pentesting.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-none border border-gray-200 text-center">
+                    <div class="w-16 h-16 bg-gray-100 rounded-none mx-auto mb-4 flex items-center justify-center">
+                        <i class="ri-terminal-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Outils de reconnaissance</h3>
+                    <p class="text-gray-600 text-sm">Nmap, Masscan, Recon-ng, theHarvester</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 text-center">
+                    <div class="w-16 h-16 bg-gray-100 rounded-none mx-auto mb-4 flex items-center justify-center">
+                        <i class="ri-bug-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Frameworks d'exploitation</h3>
+                    <p class="text-gray-600 text-sm">Metasploit, Cobalt Strike, Empire</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 text-center">
+                    <div class="w-16 h-16 bg-gray-100 rounded-none mx-auto mb-4 flex items-center justify-center">
+                        <i class="ri-shield-keyhole-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Scanners de vulnérabilités</h3>
+                    <p class="text-gray-600 text-sm">Nessus, OpenVAS, Burp Suite</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Devenez un expert en pentesting
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                La certification BISC-P vous prépare aux métiers de Pentester, 
+                Security Consultant et Vulnerability Assessor.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    S'inscrire à BISC-P
+                </button>
+                <a href="contact.html" class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    Nous contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCSJ : Benin Cyber Security Junior</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">CNSA : Certified Network Security Analyst</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CEHB : Certified Ethical Hacker – Benin</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BCPT : Benin Certified Penetration Tester</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">CISM : Certified Information Security Manager – Benin</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sécurité mobile : Protéger vos données sur smartphone - SecBj.tech</title>
+    <meta name="description" content="Guide pratique pour sécuriser vos appareils mobiles et protéger vos informations personnelles et professionnelles.">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="text-sm">
+                <a href="index.html" class="text-gray-500 hover:text-black">Accueil</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <a href="blog.html" class="text-gray-500 hover:text-black">Blog</a>
+                <span class="mx-2 text-gray-400">/</span>
+                <span class="text-gray-900">Sécurité mobile : Protéger vos données sur smartphone</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <header class="mb-12">
+                <div class="w-16 h-16 flex items-center justify-center bg-gray-100 rounded-none mb-6">
+                    <i class="ri-smartphone-line text-2xl text-black"></i>
+                </div>
+                <div class="text-sm text-gray-500 mb-4">20 Août 2025 • Sécurité • 6 min de lecture</div>
+                <h1 class="text-4xl font-bold text-gray-900 mb-6">
+                    Sécurité mobile : Protéger vos données sur smartphone
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    Guide pratique pour sécuriser vos appareils mobiles et protéger vos informations 
+                    personnelles et professionnelles. Découvrez les meilleures pratiques, les outils 
+                    essentiels et les réflexes à adopter au quotidien.
+                </p>
+            </header>
+
+            <div class="prose prose-lg max-w-none">
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">L'enjeu de la sécurité mobile</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Avec plus de 6,8 milliards d'utilisateurs de smartphones dans le monde, nos téléphones 
+                    sont devenus de véritables coffres-forts numériques contenant nos données les plus 
+                    sensibles : contacts, photos, messages, informations bancaires, accès professionnels. 
+                    Cette concentration de données fait des smartphones une cible privilégiée des cybercriminels.
+                </p>
+
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 mb-8">
+                    <h4 class="font-semibold text-red-800 mb-3">Statistiques alarmantes :</h4>
+                    <ul class="text-red-700 space-y-2">
+                        <li>• 97% des malwares mobiles ciblent Android</li>
+                        <li>• 1 application sur 36 contient des codes malveillants</li>
+                        <li>• 75% des utilisateurs ne verrouillent pas leur écran</li>
+                        <li>• 60% des violations de données impliquent des appareils mobiles</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Principales menaces mobiles</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Malwares et applications malveillantes</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les applications malveillantes représentent la principale menace. Elles peuvent voler 
+                    vos données, espionner vos activités, envoyer des SMS surtaxés ou transformer votre 
+                    téléphone en bot pour des attaques DDoS.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Réseaux Wi-Fi non sécurisés</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les points d'accès Wi-Fi publics sont souvent des pièges. Les attaquants peuvent 
+                    intercepter vos communications, créer de faux points d'accès ou injecter du code 
+                    malveillant dans les pages web que vous visitez.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Phishing et ingénierie sociale</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les attaques de phishing par SMS (smishing) et les appels frauduleux (vishing) 
+                    exploitent la confiance des utilisateurs pour obtenir leurs identifiants ou 
+                    informations personnelles.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Configuration sécurisée de base</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Verrouillage d'écran robuste</h3>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-gray-50 p-4 rounded-none text-center">
+                        <i class="ri-fingerprint-line text-3xl text-black mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Biométrie</h4>
+                        <p class="text-gray-600 text-sm">Empreinte digitale ou reconnaissance faciale</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-none text-center">
+                        <i class="ri-lock-password-line text-3xl text-black mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Code PIN</h4>
+                        <p class="text-gray-600 text-sm">Minimum 6 chiffres, éviter les séquences</p>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-none text-center">
+                        <i class="ri-grid-line text-3xl text-black mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Schéma</h4>
+                        <p class="text-gray-600 text-sm">Complexe, sans traces visibles</p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Mises à jour système</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Activez les mises à jour automatiques pour le système d'exploitation et les 
+                    applications. Ces mises à jour corrigent souvent des failles de sécurité critiques 
+                    découvertes par les chercheurs ou exploitées par les pirates.
+                </p>
+
+                <div class="bg-black text-white p-6 rounded-none mb-8">
+                    <h4 class="font-semibold mb-4">Paramètres recommandés :</h4>
+                    <ul class="space-y-2">
+                        <li>✓ Mises à jour automatiques activées</li>
+                        <li>✓ Verrouillage automatique après 30 secondes</li>
+                        <li>✓ Chiffrement du stockage activé</li>
+                        <li>✓ Localisation précise désactivée par défaut</li>
+                        <li>✓ Installation d'applications limitée aux stores officiels</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Gestion des applications</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Téléchargement sécurisé</h3>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    Privilégiez toujours les stores officiels (Google Play Store, Apple App Store) 
+                    et vérifiez les éléments suivants avant installation :
+                </p>
+                <ul class="list-disc list-inside text-gray-700 mb-6 space-y-2">
+                    <li>Nombre de téléchargements et note moyenne</li>
+                    <li>Commentaires récents des utilisateurs</li>
+                    <li>Développeur vérifié et réputé</li>
+                    <li>Permissions demandées cohérentes avec la fonction</li>
+                    <li>Date de dernière mise à jour récente</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Gestion des permissions</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Examinez régulièrement les permissions accordées à vos applications. Une application 
+                    de lampe de poche n'a pas besoin d'accéder à vos contacts ou à votre microphone.
+                </p>
+
+                <div class="bg-gray-50 p-6 rounded-none mb-8">
+                    <h4 class="font-semibold text-gray-900 mb-4">Permissions sensibles à surveiller :</h4>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <ul class="text-gray-700 space-y-2">
+                            <li>• Accès aux contacts</li>
+                            <li>• Microphone et caméra</li>
+                            <li>• Localisation GPS</li>
+                            <li>• SMS et appels</li>
+                        </ul>
+                        <ul class="text-gray-700 space-y-2">
+                            <li>• Stockage et fichiers</li>
+                            <li>• Calendrier et agenda</li>
+                            <li>• Comptes et authentification</li>
+                            <li>• Administration de l'appareil</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Protection des communications</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Messageries chiffrées</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Utilisez des applications de messagerie offrant un chiffrement de bout en bout 
+                    pour vos communications sensibles. Ces applications garantissent que seuls 
+                    l'expéditeur et le destinataire peuvent lire les messages.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white border border-gray-200 p-4 rounded-none text-center">
+                        <h4 class="font-semibold text-gray-900 mb-2">Signal</h4>
+                        <p class="text-gray-600 text-sm">Chiffrement de référence, open source</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-4 rounded-none text-center">
+                        <h4 class="font-semibold text-gray-900 mb-2">WhatsApp</h4>
+                        <p class="text-gray-600 text-sm">Chiffrement par défaut, largement utilisé</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-4 rounded-none text-center">
+                        <h4 class="font-semibold text-gray-900 mb-2">Telegram</h4>
+                        <p class="text-gray-600 text-sm">Chats secrets chiffrés disponibles</p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Navigation sécurisée</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Configurez votre navigateur mobile pour une sécurité optimale. Activez la 
+                    navigation privée pour les recherches sensibles et utilisez un VPN sur 
+                    les réseaux publics.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Sécurité des données financières</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Paiement mobile sécurisé</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les solutions de paiement mobile comme Apple Pay, Google Pay ou Samsung Pay 
+                    utilisent la tokenisation pour protéger vos données bancaires. Préférez-les 
+                    à la saisie directe de votre carte bancaire.
+                </p>
+
+                <div class="bg-gray-50 p-6 rounded-none border-l-4 border-black mb-8">
+                    <h4 class="font-semibold text-gray-900 mb-3">Bonnes pratiques bancaires :</h4>
+                    <ul class="text-gray-700 space-y-2">
+                        <li>• Utilisez l'application officielle de votre banque</li>
+                        <li>• Activez les notifications pour tous les mouvements</li>
+                        <li>• Ne sauvegardez jamais vos codes PIN</li>
+                        <li>• Déconnectez-vous après chaque utilisation</li>
+                        <li>• Vérifiez régulièrement vos comptes</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Outils de sécurité recommandés</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Antivirus mobile</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Bien qu'iOS soit naturellement plus sécurisé, Android bénéficie d'une protection 
+                    antivirus. Choisissez une solution réputée qui n'impacte pas trop les performances.
+                </p>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Gestionnaire de mots de passe</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Un gestionnaire de mots de passe mobile synchronisé vous permet d'utiliser des 
+                    mots de passe uniques et complexes pour tous vos comptes, tout en simplifiant 
+                    la connexion grâce à l'authentification biométrique.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-white border border-gray-200 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-3">Solutions recommandées</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• Bitwarden (gratuit, open source)</li>
+                            <li>• 1Password (professionnel)</li>
+                            <li>• LastPass (populaire)</li>
+                            <li>• Dashlane (interface intuitive)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border border-gray-200 p-6 rounded-none">
+                        <h4 class="font-semibold text-gray-900 mb-3">Fonctionnalités clés</h4>
+                        <ul class="text-gray-700 text-sm space-y-2">
+                            <li>• Génération de mots de passe</li>
+                            <li>• Synchronisation multi-appareils</li>
+                            <li>• Authentification 2FA</li>
+                            <li>• Audit de sécurité</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Que faire en cas de compromission ?</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Réaction immédiate</h3>
+                <div class="bg-red-50 p-6 rounded-none mb-8">
+                    <h4 class="font-semibold text-red-800 mb-4">Actions d'urgence :</h4>
+                    <ol class="text-red-700 space-y-2">
+                        <li><strong>1.</strong> Isoler l'appareil (mode avion)</li>
+                        <li><strong>2.</strong> Changer tous les mots de passe importants</li>
+                        <li><strong>3.</strong> Révoquer les sessions actives</li>
+                        <li><strong>4.</strong> Contacter votre banque si nécessaire</li>
+                        <li><strong>5.</strong> Effectuer une analyse antivirus complète</li>
+                    </ol>
+                </div>
+
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">Récupération et prévention</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Après un incident, effectuez une remise à zéro complète si nécessaire. 
+                    Restaurez vos données depuis une sauvegarde propre et renforcez vos 
+                    mesures de sécurité pour éviter une récidive.
+                </p>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Sécurité mobile en entreprise</h2>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-8 mb-4">BYOD et MDM</h3>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    Les entreprises adoptant le BYOD (Bring Your Own Device) doivent mettre en place 
+                    des solutions de Mobile Device Management (MDM) pour sécuriser les données 
+                    professionnelles sur les appareils personnels.
+                </p>
+
+                <div class="bg-black text-white p-6 rounded-none mb-8">
+                    <h4 class="font-semibold mb-4">Fonctionnalités MDM essentielles :</h4>
+                    <ul class="space-y-2">
+                        <li>• Chiffrement forcé des données</li>
+                        <li>• Effacement à distance en cas de perte</li>
+                        <li>• Contrôle des applications installées</li>
+                        <li>• Séparation des données personnelles/professionnelles</li>
+                        <li>• Politique de mots de passe renforcée</li>
+                    </ul>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Conclusion</h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                    La sécurité mobile n'est plus une option mais une nécessité. En appliquant 
+                    ces bonnes pratiques et en restant vigilant face aux nouvelles menaces, 
+                    vous pouvez considérablement réduire les risques pesant sur vos données 
+                    personnelles et professionnelles.
+                </p>
+                
+                <p class="text-gray-700 leading-relaxed">
+                    La formation continue est essentielle dans ce domaine en constante évolution. 
+                    SecBj.tech propose des modules spécialisés en sécurité mobile dans ses 
+                    certifications BSCP et CBEH pour approfondir ces connaissances.
+                </p>
+            </div>
+
+            <!-- Author Info -->
+            <div class="mt-16 pt-8 border-t border-gray-200">
+                <div class="flex items-center">
+                    <div class="w-16 h-16 bg-gray-200 rounded-none flex items-center justify-center mr-4">
+                        <i class="ri-user-line text-2xl text-gray-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">M. Kofi ASANTE</h4>
+                        <p class="text-gray-600">Expert en Sécurité Mobile - SecBj.tech</p>
+                        <p class="text-sm text-gray-500">Spécialiste en sécurité des appareils mobiles et IoT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-black">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">
+                Approfondissez vos connaissances en sécurité
+            </h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Découvrez nos formations spécialisées en sécurité des systèmes et réseaux
+            </p>
+            <a href="bscp.html" class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-50 transition-colors">
+                Découvrir la certification BSCP
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCFA : Fundamentals Associate</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">BSCP : Security Certified Practitioner</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CBEH : Certified Ethical Hacker</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BPCP : Penetration & Control Professional</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">BCMS : Cybersecurity Manager Standard</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

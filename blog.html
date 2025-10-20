@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Actualités - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Image principale -->
+                <div class="flex justify-center lg:justify-start">
+                    <img src="assets/Blog.png" alt="Illustration blog cybersécurité - Articles et actualités SecBj.tech" class="w-full h-auto rounded-none object-contain">
+                </div>
+                
+                <div class="text-left lg:order-last">
+                    <h1 class="text-4xl font-bold text-gray-900 mb-6">Blog & Actualités</h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Découvrez les dernières tendances, conseils et analyses en cybersécurité. 
+                        Restez informé des évolutions du secteur au Bénin et en Afrique de l'Ouest.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#articles" class="bg-black text-white px-6 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors text-center">
+                            Lire nos articles
+                        </a>
+                        <a href="newsletter.html" class="border border-black text-black px-6 py-3 rounded-none font-medium hover:bg-black hover:text-white transition-colors text-center">
+                            S'abonner à la newsletter
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles principaux -->
+    <section id="articles" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Article principal -->
+                <div class="lg:col-span-2">
+                    <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 mb-8">
+                        <div class="p-8">
+                            <div class="w-16 h-16 flex items-center justify-center bg-gray-100 rounded-none mb-6">
+                                <i class="ri-error-warning-line text-2xl text-black"></i>
+                            </div>
+                            <div class="text-sm text-gray-500 mb-3">8 Septembre 2025 • Analyse</div>
+                            <h2 class="text-3xl font-bold text-gray-900 mb-4 hover:text-black transition-colors">
+                                Les menaces cybernétiques en Afrique de l'Ouest : État des lieux 2025
+                            </h2>
+                            <p class="text-gray-600 leading-relaxed mb-6">
+                                L'Afrique de l'Ouest fait face à une recrudescence des cyberattaques ciblant particulièrement 
+                                le secteur bancaire et les infrastructures critiques. Cette analyse complète examine les principales 
+                                menaces qui touchent la région et propose des stratégies de défense adaptées au contexte local.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <a href="article-menaces-afrique-ouest.html" class="inline-flex items-center text-black font-medium hover:underline">
+                                    Lire l'article complet
+                                    <i class="ri-arrow-right-line ml-2"></i>
+                                </a>
+                                <div class="flex items-center text-gray-500 text-sm">
+                                    <i class="ri-time-line mr-1"></i>
+                                    8 min de lecture
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="space-y-8">
+                    <!-- Articles récents -->
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <h3 class="text-xl font-bold text-gray-900 mb-6">Articles récents</h3>
+                        <div class="space-y-4">
+                            <div class="border-b border-gray-200 pb-4">
+                                <div class="text-sm text-gray-500 mb-1">2 Septembre 2025</div>
+                                <h4 class="font-medium text-gray-900 hover:text-black transition-colors">
+                                    <a href="article-certification-bisc.html">Comment réussir sa certification BISC : Guide complet</a>
+                                </h4>
+                            </div>
+                            <div class="border-b border-gray-200 pb-4">
+                                <div class="text-sm text-gray-500 mb-1">28 Août 2025</div>
+                                <h4 class="font-medium text-gray-900 hover:text-black transition-colors">
+                                    <a href="article-pentest-101.html">Pentest 101 : Introduction aux tests d'intrusion</a>
+                                </h4>
+                            </div>
+                            <div>
+                                <div class="text-sm text-gray-500 mb-1">25 Août 2025</div>
+                                <h4 class="font-medium text-gray-900 hover:text-black transition-colors">
+                                    <a href="article-rgpd-benin.html">RGPD au Bénin : Implications pour les entreprises</a>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Catégories -->
+                    <div class="bg-gray-50 p-6 rounded-none">
+                        <h3 class="text-xl font-bold text-gray-900 mb-6">Catégories</h3>
+                        <div class="space-y-2">
+                            <a href="#" class="flex items-center justify-between text-gray-700 hover:text-black transition-colors">
+                                <span>Analyses & Tendances</span>
+                                <span class="text-sm text-gray-500">12</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between text-gray-700 hover:text-black transition-colors">
+                                <span>Formations BISC</span>
+                                <span class="text-sm text-gray-500">8</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between text-gray-700 hover:text-black transition-colors">
+                                <span>Actualités Secteur</span>
+                                <span class="text-sm text-gray-500">15</span>
+                            </a>
+                            <a href="#" class="flex items-center justify-between text-gray-700 hover:text-black transition-colors">
+                                <span>Conseils Pratiques</span>
+                                <span class="text-sm text-gray-500">6</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Autres articles -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-graduation-cap-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">2 Septembre 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Comment réussir sa certification BISC : Guide complet
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Conseils pratiques et méthodologie pour maximiser vos chances de réussite 
+                            aux examens de certification BISC.
+                        </p>
+                        <a href="article-certification-bisc.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-bug-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">28 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Pentest 101 : Introduction aux tests d'intrusion
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Découvrez les fondamentaux des tests d'intrusion, les outils essentiels 
+                            et les méthodologies utilisées par les professionnels.
+                        </p>
+                        <a href="article-pentest-101.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-file-shield-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">25 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            RGPD au Bénin : Implications pour les entreprises
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Analyse des nouvelles réglementations sur la protection des données 
+                            et leur impact sur les entreprises béninoises.
+                        </p>
+                        <a href="article-rgpd-benin.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-smartphone-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">20 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Sécurité mobile : Protéger vos données sur smartphone
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Guide pratique pour sécuriser vos appareils mobiles et protéger 
+                            vos informations personnelles et professionnelles.
+                        </p>
+                        <a href="article-securite-mobile.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-cloud-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">15 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Cloud Security : Sécuriser vos données dans le nuage
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Meilleures pratiques pour sécuriser vos infrastructures cloud 
+                            et garantir la confidentialité de vos données.
+                        </p>
+                        <a href="article-cloud-security.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <div class="p-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mb-4">
+                            <i class="ri-team-line text-xl text-black"></i>
+                        </div>
+                        <div class="text-sm text-gray-500 mb-3">10 Août 2025</div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-black transition-colors">
+                            Sensibilisation cybersécurité : Former vos équipes
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            Comment mettre en place un programme de sensibilisation efficace 
+                            pour réduire les risques humains en cybersécurité.
+                        </p>
+                        <a href="article-sensibilisation-cybersecurite.html" class="inline-flex items-center text-black font-medium hover:underline">
+                            Lire l'article
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="flex justify-center mt-12">
+                <div class="flex items-center space-x-2">
+                    <button class="px-4 py-2 border border-gray-300 rounded-none text-gray-700 hover:border-black hover:text-black transition-colors">
+                        Précédent
+                    </button>
+                    <button class="px-4 py-2 bg-black text-white rounded-none">1</button>
+                    <button class="px-4 py-2 border border-gray-300 rounded-none text-gray-700 hover:border-black hover:text-black transition-colors">2</button>
+                    <button class="px-4 py-2 border border-gray-300 rounded-none text-gray-700 hover:border-black hover:text-black transition-colors">3</button>
+                    <button class="px-4 py-2 border border-gray-300 rounded-none text-gray-700 hover:border-black hover:text-black transition-colors">
+                        Suivant
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Restez informé des dernières actualités
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Abonnez-vous à notre newsletter pour recevoir les derniers articles, 
+                analyses et conseils en cybersécurité directement dans votre boîte mail.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+                <input type="email" placeholder="Votre adresse email" class="flex-1 px-4 py-3 rounded-none border border-gray-600 bg-transparent text-white placeholder-gray-400 focus:outline-none focus:border-white">
+                <button class="bg-white text-black px-8 py-3 rounded-none font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    S'abonner
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-linkedin-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCSJ : Benin Cyber Security Junior</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">CNSA : Certified Network Security Analyst</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CEHB : Certified Ethical Hacker – Benin</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BCPT : Benin Certified Penetration Tester</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">CISM : Certified Information Security Manager – Benin</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="inscription.html" class="hover:text-white transition-colors">Inscription</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

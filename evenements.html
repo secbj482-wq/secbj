@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Événements - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Nos Événements</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Participez à nos conférences, ateliers et formations pour rester à la pointe de la cybersécurité. 
+                    Rencontrez des experts et développez votre réseau professionnel.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Événements à venir -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Événements à venir</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ne manquez pas nos prochains événements dédiés à la cybersécurité.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Cybersécurité & IA.png" alt="Conférence Cybersécurité & IA" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">15 Octobre 2025 • 14h00-18h00</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cybersécurité & IA</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Conférence sur l'impact de l'intelligence artificielle dans la cybersécurité moderne. 
+                        Découvrez les opportunités et les défis de l'IA en sécurité informatique.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm mb-4">
+                        <i class="ri-map-pin-line mr-2"></i>
+                        <span>Centre de Conférences Ganhi, Cotonou</span>
+                    </div>
+                    <div class="flex items-center text-gray-600 text-sm mb-6">
+                        <i class="ri-user-line mr-2"></i>
+                        <span>150 places disponibles</span>
+                    </div>
+                    <button class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">
+                        S'inscrire gratuitement
+                    </button>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Atelier Pentest.png" alt="Atelier Pentest pratique" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">22 Octobre 2025 • 09h00-17h00</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Atelier Pentest Pratique</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Formation pratique sur les techniques de tests d'intrusion pour débutants. 
+                        Hands-on avec des outils professionnels et des environnements de lab.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm mb-4">
+                        <i class="ri-map-pin-line mr-2"></i>
+                        <span>Lab SecBj.tech, Cotonou</span>
+                    </div>
+                    <div class="flex items-center text-gray-600 text-sm mb-6">
+                        <i class="ri-user-line mr-2"></i>
+                        <span>25 places disponibles</span>
+                    </div>
+                    <button class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">
+                        S'inscrire - 15 000 FCFA
+                    </button>
+                </div>
+                
+                <div class="bg-white p-6 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300">
+                    <img src="assets/Image Forum Cybersécurité.png" alt="Forum Cybersécurité Bénin" class="w-full h-32 rounded-none mb-4 object-cover">
+                    <div class="text-sm text-gray-500 mb-2">5 Novembre 2025 • 08h00-18h00</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Forum Cybersécurité Bénin</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Rencontre annuelle entre professionnels, étudiants et entreprises du secteur 
+                        cybersécurité au Bénin. Networking, présentations et table ronde.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm mb-4">
+                        <i class="ri-map-pin-line mr-2"></i>
+                        <span>Palais des Congrès, Cotonou</span>
+                    </div>
+                    <div class="flex items-center text-gray-600 text-sm mb-6">
+                        <i class="ri-user-line mr-2"></i>
+                        <span>300 places disponibles</span>
+                    </div>
+                    <button class="w-full bg-black text-white py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">
+                        S'inscrire - 25 000 FCFA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Événements passés -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Événements passés</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Découvrez les moments forts de nos précédents événements.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <img src="assets/Icône Lancement.png" alt="Lancement plateforme" class="w-16 h-16 rounded-none mr-4 object-cover">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Lancement SecBj.tech</h3>
+                            <div class="text-gray-600">15 Juin 2025</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Événement de lancement officiel de SecBj.tech avec la présentation des 5 certifications béninoises. 
+                        Plus de 200 participants, dont des représentants du gouvernement et du secteur privé.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm">
+                        <i class="ri-user-line mr-2"></i>
+                        <span>200+ participants</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <img src="assets/Icône RGPD.png" alt="Conférence RGPD" class="w-16 h-16 rounded-none mr-4 object-cover">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Webinaire RGPD</h3>
+                            <div class="text-gray-600">28 Juillet 2025</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Webinaire sur l'application du RGPD au Bénin et ses implications pour les entreprises locales. 
+                        Session interactive avec questions-réponses en direct.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm">
+                        <i class="ri-user-line mr-2"></i>
+                        <span>150+ participants en ligne</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mr-4">
+                            <i class="ri-graduation-cap-line text-xl text-black"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Première Promotion BCSJ</h3>
+                            <div class="text-gray-600">10 Août 2025</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Cérémonie de remise des premiers certificats BCSJ à 50 professionnels béninois. 
+                        Moment historique pour la cybersécurité au Bénin.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm">
+                        <i class="ri-award-line mr-2"></i>
+                        <span>50 certifiés BCSJ</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-gray-100 rounded-none mr-4">
+                            <i class="ri-building-line text-xl text-black"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Partenariat Entreprises</h3>
+                            <div class="text-gray-600">5 Septembre 2025</div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Signature de partenariats avec 10 grandes entreprises béninoises pour la formation 
+                        de leurs équipes en cybersécurité.
+                    </p>
+                    <div class="flex items-center text-gray-600 text-sm">
+                        <i class="ri-handshake-line mr-2"></i>
+                        <span>10 partenaires entreprises</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types d'événements -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Types d'événements</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Découvrez la variété de nos événements adaptés à tous les profils.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-gray-100 rounded-none mx-auto mb-6">
+                        <i class="ri-presentation-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Conférences</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Présentations d'experts sur les dernières tendances et innovations 
+                        en cybersécurité. Format inspirant et informatif.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-gray-100 rounded-none mx-auto mb-6">
+                        <i class="ri-tools-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Ateliers pratiques</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Sessions hands-on pour apprendre en pratiquant. Utilisation d'outils 
+                        professionnels et exercices concrets.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-gray-100 rounded-none mx-auto mb-6">
+                        <i class="ri-group-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Networking</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Rencontres professionnelles pour développer votre réseau 
+                        et échanger avec les acteurs du secteur.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section CTA -->
+    <section class="py-24 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">
+                Rejoignez notre communauté
+            </h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Ne manquez aucun de nos événements ! Inscrivez-vous à notre newsletter 
+                pour être informé en avant-première de nos prochains événements.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="contact.html" class="bg-white text-black px-8 py-4 rounded-none text-lg font-medium hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    Nous contacter
+                </a>
+                <button class="border border-white text-white px-8 py-4 rounded-none text-lg font-medium hover:bg-white hover:text-black transition-colors whitespace-nowrap">
+                    S'abonner aux actualités
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+                <!-- Logo et description -->
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-12 w-auto filter invert brightness-0">
+                    <p class="text-gray-400 text-sm text-center md:text-left max-w-xs">
+                        Plateforme béninoise de cybersécurité
+                    </p>
+                </div>
+                
+                <!-- Liens utiles -->
+                <div class="text-center">
+                    <div class="flex flex-wrap justify-center gap-6 text-sm mb-3">
+                        <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-400 hover:text-white transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-400 hover:text-white transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                        <a href="inscription.html" class="text-gray-400 hover:text-white transition-colors">Inscription</a>
+                    </div>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm">
+                        <a href="politique-confidentialite.html" class="text-gray-400 hover:text-white transition-colors">Politique de confidentialité</a>
+                        <a href="conditions-utilisation.html" class="text-gray-400 hover:text-white transition-colors">Conditions d'utilisation</a>
+                    </div>
+                </div>
+                
+                <!-- Réseaux sociaux -->
+                <div class="flex space-x-3">
+                    <a href="https://linkedin.com/company/secbj-tech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-linkedin-fill text-sm"></i>
+                    </a>
+                    <a href="https://twitter.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-twitter-fill text-sm"></i>
+                    </a>
+                    <a href="https://facebook.com/secbjtech" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded hover:bg-gray-700 transition-colors">
+                        <i class="ri-facebook-fill text-sm"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 mt-6 pt-4 text-center">
+                <p class="text-gray-500 text-xs">
+                    © 2025 SecBj.tech. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

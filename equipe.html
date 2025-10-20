@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Équipe - SecBj.tech</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#333333'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'lg': '12px',
+                        'xl': '16px',
+                        '2xl': '24px',
+                        'full': '9999px'
+                    },
+                    fontFamily: {
+                        'logo': ['Pacifico', 'cursive'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-white">
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html"><img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech - Plateforme béninoise de cybersécurité" class="h-24 w-auto"></a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Accueil</a>
+                        <a href="catalogue.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Catalogue</a>
+                        <a href="a-propos.html" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium transition-colors">À propos</a>
+                        <a href="contact.html" class="text-gray-700 hover:text-black px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="inscription.html" class="bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors">Inscription</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-black w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Notre Équipe</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Rencontrez les experts béninois qui façonnent l'avenir de la cybersécurité en Afrique de l'Ouest.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Notre Équipe -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 text-center">
+                    <div class="w-24 h-24 bg-gray-100 rounded-none mx-auto mb-6 flex items-center justify-center">
+                        <i class="ri-user-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Dr. Koffi MENSAH</h3>
+                    <div class="text-black font-medium mb-4">Directeur Technique</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Expert en sécurité des systèmes d'information avec plus de 15 ans d'expérience. 
+                        Docteur en informatique, spécialisé dans la cryptographie et la sécurité réseau.
+                    </p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 text-center">
+                    <div class="w-24 h-24 bg-gray-100 rounded-none mx-auto mb-6 flex items-center justify-center">
+                        <i class="ri-user-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Mme Adjoa TOGNON</h3>
+                    <div class="text-black font-medium mb-4">Experte Pentest</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Spécialiste en tests d'intrusion et audit de sécurité. Certifiée CEH et OSCP, 
+                        elle forme la nouvelle génération de pentesteurs au Bénin.
+                    </p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200 hover:border-black hover:shadow-lg transition-all duration-300 text-center">
+                    <div class="w-24 h-24 bg-gray-100 rounded-none mx-auto mb-6 flex items-center justify-center">
+                        <i class="ri-user-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">M. Yves AKPOVI</h3>
+                    <div class="text-black font-medium mb-4">Architecte Sécurité</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Architecte en sécurité informatique, expert en gouvernance et conformité. 
+                        Il supervise la conception des programmes de formation béninois.
+                    </p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-100 rounded-none hover:bg-black hover:text-white transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Vision d'équipe -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Notre Vision Collective</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Une équipe unie par la passion de la cybersécurité et l'engagement pour l'excellence.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Excellence & Innovation</h3>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Notre équipe combine expertise technique internationale et connaissance approfondie 
+                        du contexte béninois pour offrir des formations de cybersécurité adaptées et efficaces.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="ri-check-line text-black mr-3"></i>
+                            <span class="text-gray-700">15+ années d'expérience collective</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-check-line text-black mr-3"></i>
+                            <span class="text-gray-700">Certifications internationales reconnues</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="ri-check-line text-black mr-3"></i>
+                            <span class="text-gray-700">Expertise locale et contextuelle</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-none border border-gray-200">
+                    <div class="w-16 h-16 flex items-center justify-center bg-black rounded-none mb-6">
+                        <i class="ri-team-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Rejoignez Notre Mission</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Nous recherchons constamment des talents passionnés pour renforcer notre équipe 
+                        et contribuer au développement de la cybersécurité au Bénin.
+                    </p>
+                    <a href="contact.html" class="inline-flex items-center bg-black text-white px-6 py-3 rounded-none font-medium hover:bg-gray-800 transition-colors">
+                        <i class="ri-mail-line mr-2"></i>
+                        Nous Contacter
+                        <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <img src="assets/Logo-SecBjtech.svg" alt="SecBj.tech" class="h-24 w-auto mb-4 filter invert brightness-0">
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Plateforme béninoise de formation et certification en cybersécurité. 
+                        Développer les compétences, protéger l'avenir numérique.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-linkedin-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-twitter-fill text-lg"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-none hover:bg-black transition-colors">
+                            <i class="ri-facebook-fill text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Certifications</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bcfa.html" class="hover:text-white transition-colors">BCSJ : Benin Cyber Security Junior</a></li>
+                        <li><a href="bscp.html" class="hover:text-white transition-colors">CNSA : Certified Network Security Analyst</a></li>
+                        <li><a href="cbeh.html" class="hover:text-white transition-colors">CEHB : Certified Ethical Hacker – Benin</a></li>
+                        <li><a href="bpcp.html" class="hover:text-white transition-colors">BCPT : Benin Certified Penetration Tester</a></li>
+                        <li><a href="bcms.html" class="hover:text-white transition-colors">CISM : Certified Information Security Manager – Benin</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="a-propos.html" class="hover:text-white transition-colors">À propos</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="evenements.html" class="hover:text-white transition-colors">Événements</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="inscription.html" class="hover:text-white transition-colors">Inscription</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 SecBj.tech. Tous droits réservés. Plateforme béninoise de cybersécurité.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbot-button" class="chatbot-button">
+            <i class="ri-message-3-line"></i>
+        </button>
+        
+        <div id="chatbot-popup" class="chatbot-popup">
+            <div class="chatbot-header">
+                <h3 class="font-semibold">Assistant SecBj.tech</h3>
+                <button id="chatbot-close" class="chatbot-close">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-quick-actions">
+                    <button class="quick-action-btn">Nos certifications</button>
+                    <button class="quick-action-btn">Tarifs</button>
+                    <button class="quick-action-btn">Inscription</button>
+                    <button class="quick-action-btn">Événements</button>
+                </div>
+                
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <!-- Messages will be added here dynamically -->
+                </div>
+                
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Tapez votre message...">
+                    <button id="chatbot-send" class="chatbot-send">
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
